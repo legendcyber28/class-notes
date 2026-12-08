@@ -1,0 +1,23 @@
+{
+  "name": "Class Notes - DevSpace with Prashant",
+  "short_name": "DSP Notes",
+  "description": "Free chapter-wise PDF notes for Class 8, 9 and 10 Maths and Science.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16181D",
+  "theme_color": "#16181D",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

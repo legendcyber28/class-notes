@@ -1,0 +1,1180 @@
+{
+ "class10-science-ch1": [
+  {
+   "q": "CaO (quick lime) reacts vigorously with water to form slaked lime. This reaction is an example of:",
+   "opts": [
+    "Combination reaction",
+    "Decomposition reaction",
+    "Displacement reaction",
+    "Double displacement reaction"
+   ],
+   "a": 0,
+   "why": "Two substances (CaO and H2O) combine to form a single product Ca(OH)2, so it is a combination reaction. It also releases a lot of heat, so it is exothermic.",
+   "level": "easy"
+  },
+  {
+   "q": "Which gas is evolved when zinc granules react with dilute sulphuric acid?",
+   "opts": [
+    "Oxygen",
+    "Hydrogen",
+    "Sulphur dioxide",
+    "Carbon dioxide"
+   ],
+   "a": 1,
+   "why": "Zn + H2SO4 -> ZnSO4 + H2. The gas evolved is hydrogen, which burns with a pop sound.",
+   "level": "easy"
+  },
+  {
+   "q": "Fe2O3 + 2Al -> Al2O3 + 2Fe. This reaction (used to join railway tracks) is a:",
+   "opts": [
+    "Combination reaction",
+    "Decomposition reaction",
+    "Displacement reaction",
+    "Neutralisation reaction"
+   ],
+   "a": 2,
+   "why": "More reactive aluminium displaces iron from its oxide. This is a displacement reaction (thermite reaction) and it is highly exothermic.",
+   "level": "medium"
+  },
+  {
+   "q": "In the reaction 2Mg + O2 -> 2MgO, magnesium is said to be:",
+   "opts": [
+    "Reduced",
+    "Oxidised",
+    "Neutralised",
+    "Decomposed"
+   ],
+   "a": 1,
+   "why": "Magnesium gains oxygen to form MgO. Gain of oxygen is called oxidation.",
+   "level": "easy"
+  },
+  {
+   "q": "Which of these is an example of a decomposition reaction carried out by heat?",
+   "opts": [
+    "Burning of methane",
+    "Heating calcium carbonate to form CaO and CO2",
+    "Rusting of iron",
+    "Respiration"
+   ],
+   "a": 1,
+   "why": "CaCO3 breaks into CaO and CO2 on heating - one reactant splits into two products, which is thermal decomposition.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch2": [
+  {
+   "q": "The pH of a neutral solution at 25 C is:",
+   "opts": [
+    "0",
+    "1",
+    "7",
+    "14"
+   ],
+   "a": 2,
+   "why": "On the pH scale, 7 is neutral. Below 7 is acidic and above 7 is basic.",
+   "level": "easy"
+  },
+  {
+   "q": "What happens when turmeric paste comes in contact with soap solution?",
+   "opts": [
+    "It turns blue",
+    "It turns red",
+    "It turns green",
+    "No change"
+   ],
+   "a": 1,
+   "why": "Soap is basic in nature, and turmeric (a natural indicator) turns red in basic solutions.",
+   "level": "easy"
+  },
+  {
+   "q": "The common name of CaOCl2 is:",
+   "opts": [
+    "Washing soda",
+    "Baking soda",
+    "Bleaching powder",
+    "Plaster of Paris"
+   ],
+   "a": 2,
+   "why": "CaOCl2 is bleaching powder, prepared by the action of chlorine on dry slaked lime Ca(OH)2.",
+   "level": "medium"
+  },
+  {
+   "q": "The chemical formula of washing soda is:",
+   "opts": [
+    "Na2CO3.10H2O",
+    "NaHCO3",
+    "CaSO4.2H2O",
+    "NaOH"
+   ],
+   "a": 0,
+   "why": "Washing soda is sodium carbonate decahydrate, Na2CO3.10H2O. Recrystallisation of sodium carbonate gives washing soda.",
+   "level": "medium"
+  },
+  {
+   "q": "Antacids like magnesium hydroxide give relief from acidity because they:",
+   "opts": [
+    "Increase acid production",
+    "Neutralise excess stomach acid",
+    "Absorb food",
+    "Kill bacteria"
+   ],
+   "a": 1,
+   "why": "Antacids are mild bases that neutralise the excess hydrochloric acid produced in the stomach.",
+   "level": "easy"
+  }
+ ],
+ "class10-science-ch3": [
+  {
+   "q": "Which metal is so reactive that it is stored under kerosene?",
+   "opts": [
+    "Iron",
+    "Copper",
+    "Sodium",
+    "Gold"
+   ],
+   "a": 2,
+   "why": "Sodium reacts vigorously with oxygen and moisture in air, so it is kept immersed in kerosene to protect it.",
+   "level": "easy"
+  },
+  {
+   "q": "Most metal oxides are:",
+   "opts": [
+    "Acidic",
+    "Basic",
+    "Neutral",
+    "Amphoteric only"
+   ],
+   "a": 1,
+   "why": "Metals react with oxygen to form metal oxides, and most metal oxides are basic in nature. Some, like Al2O3 and ZnO, are amphoteric.",
+   "level": "medium"
+  },
+  {
+   "q": "Which of the following is an amphoteric oxide?",
+   "opts": [
+    "CO2",
+    "SO2",
+    "Al2O3",
+    "CaO"
+   ],
+   "a": 2,
+   "why": "Aluminium oxide (Al2O3) reacts with both acids and bases, so it is amphoteric. CO2 and SO2 are acidic; CaO is basic.",
+   "level": "medium"
+  },
+  {
+   "q": "The most malleable metal is:",
+   "opts": [
+    "Iron",
+    "Aluminium",
+    "Gold",
+    "Copper"
+   ],
+   "a": 2,
+   "why": "Gold is the most malleable metal - one gram of gold can be beaten into a sheet of about 2 square metres.",
+   "level": "easy"
+  },
+  {
+   "q": "Which non-metal is a good conductor of electricity?",
+   "opts": [
+    "Sulphur",
+    "Graphite",
+    "Phosphorus",
+    "Iodine"
+   ],
+   "a": 1,
+   "why": "Graphite, an allotrope of carbon, conducts electricity because of its free electrons. Most other non-metals are insulators.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch4": [
+  {
+   "q": "Carbon forms covalent bonds because it has:",
+   "opts": [
+    "4 valence electrons, so it shares electrons",
+    "4 valence electrons, so it loses electrons",
+    "8 valence electrons, so it is inert",
+    "2 valence electrons, so it gains electrons"
+   ],
+   "a": 0,
+   "why": "Carbon has 4 valence electrons; gaining or losing 4 is energetically hard, so it shares electrons to form covalent bonds.",
+   "level": "easy"
+  },
+  {
+   "q": "Catenation is the property of carbon to:",
+   "opts": [
+    "Conduct electricity",
+    "Form long chains, branches and rings with its own atoms",
+    "React with oxygen",
+    "Form ionic bonds with metals"
+   ],
+   "a": 1,
+   "why": "Catenation is self-linking: carbon atoms bond with each other to make chains, branches and rings.",
+   "level": "easy"
+  },
+  {
+   "q": "Which allotrope of carbon is a good conductor of electricity?",
+   "opts": [
+    "Diamond",
+    "Graphite",
+    "Fullerene (C-60)",
+    "Coal"
+   ],
+   "a": 1,
+   "why": "In graphite each carbon bonds to 3 others, leaving free electrons between layers that conduct electricity. Diamond has no free electrons.",
+   "level": "medium"
+  },
+  {
+   "q": "The general formula of an alkene is:",
+   "opts": [
+    "CnH2n+2",
+    "CnH2n",
+    "CnH2n-2",
+    "CnHn"
+   ],
+   "a": 1,
+   "why": "Alkenes have one double bond: CnH2n. CnH2n+2 is alkane, CnH2n-2 is alkyne.",
+   "level": "medium"
+  },
+  {
+   "q": "Covalent compounds generally have low melting and boiling points because:",
+   "opts": [
+    "Their molecules have weak forces between them",
+    "They contain free ions",
+    "They are all gases at room temperature",
+    "Their atoms are very small"
+   ],
+   "a": 0,
+   "why": "Intermolecular forces in covalent compounds are weak, so little heat is needed to separate the molecules.",
+   "level": "hard"
+  }
+ ],
+ "class10-science-ch5": [
+  {
+   "q": "Photosynthesis ke liye kaunsi cheezein zaroori hain?",
+   "opts": [
+    "Sunlight, chlorophyll, CO2, water",
+    "Only sunlight aur water",
+    "Oxygen, glucose, chlorophyll",
+    "CO2 aur O2 dono"
+   ],
+   "a": 0,
+   "why": "Photosynthesis 6CO2 + 12H2O -> glucose + O2 ke liye sunlight, chlorophyll, CO2 aur paani chahta hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Anaerobic respiration human muscles mein kya banati hai jisse cramps hote hain?",
+   "opts": [
+    "Ethanol",
+    "Lactic acid",
+    "Acetic acid",
+    "Glucose"
+   ],
+   "a": 1,
+   "why": "Muscles mein pyruvate bina O2 ke lactic acid mein badalta hai; lactic acid jamne se cramps hote hain.",
+   "level": "easy"
+  },
+  {
+   "q": "Fat ko emulsify karne wala juice kaunsa hai aur kahan banta hai?",
+   "opts": [
+    "Pepsin, stomach mein",
+    "Bile, liver mein",
+    "Amylase, salivary glands mein",
+    "Insulin, pancreas mein"
+   ],
+   "a": 1,
+   "why": "Liver bile banata hai jo fat ko chhote globules mein todta hai (emulsification) aur acidic food ko neutral karta hai.",
+   "level": "medium"
+  },
+  {
+   "q": "Double circulation ka matlab hai:",
+   "opts": [
+    "Blood heart mein ek chakkar mein 2 baar guzarta hai",
+    "Heart ke 2 chambers hote hain",
+    "Blood sirf lungs mein do baar jaata hai",
+    "Arteries aur veins ka milna"
+   ],
+   "a": 0,
+   "why": "Ek poori circulation mein blood heart se do baar guzarta hai - lungs aur body ke raaste - isliye oxygenated aur deoxygenated blood mix nahi hota.",
+   "level": "medium"
+  },
+  {
+   "q": "Paudhon mein food (glucose) ka transport hota hai:",
+   "opts": [
+    "Xylem se, transpiration pull ke saath",
+    "Phloem se, translocation mein ATP use hokar",
+    "Stomata se",
+    "Roots se seedhe patton tak"
+   ],
+   "a": 1,
+   "why": "Phloem patton se food poore paudhe mein pahunchata hai (translocation), jisme ATP use hota hai. Xylem sirf paani aur minerals le jaata hai.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch6": [
+  {
+   "q": "Reflex action ka control centre hota hai:",
+   "opts": [
+    "Cerebrum",
+    "Spinal cord",
+    "Cerebellum",
+    "Medulla"
+   ],
+   "a": 1,
+   "why": "Reflex achanak bina soche hone wala tez response hai jo spinal cord control karta hai; brain tak baat baad mein jaati hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Do neurons ke beech ka gap jahan chemical se impulse aage badhta hai, kehlata hai:",
+   "opts": [
+    "Axon",
+    "Dendrite",
+    "Synapse",
+    "Myelin sheath"
+   ],
+   "a": 2,
+   "why": "Synapse do neurons ke beech ka chhota gap hai jahan chemical messenger se impulse cross hota hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Body ka balance aur posture kaunsa hissa sambhalta hai?",
+   "opts": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Pons"
+   ],
+   "a": 1,
+   "why": "Hind-brain ka cerebellum balance aur posture control karta hai; medulla involuntary kaam (heartbeat, saans) karta hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Diabetes kis hormone ki kami se hoti hai, aur wo kis gland se nikalta hai?",
+   "opts": [
+    "Thyroxin, thyroid",
+    "Insulin, pancreas",
+    "Growth hormone, pituitary",
+    "Adrenaline, adrenal"
+   ],
+   "a": 1,
+   "why": "Pancreas se nikalne wala insulin blood sugar kam karta hai; uski kami se diabetes hoti hai.",
+   "level": "medium"
+  },
+  {
+   "q": "Shoot ka light ki taraf mudna (phototropism) kaise hota hai?",
+   "opts": [
+    "Gibberellin stem ko seedhe khada karta hai",
+    "Auxin light ki opposite side jama hokar cells ko lamba karta hai",
+    "Cytokinin light ki taraf cell division badhata hai",
+    "Abscisic acid patton ko ghoomata hai"
+   ],
+   "a": 1,
+   "why": "Auxin light se door wali side par jama hokar un cells ko zyada lamba karta hai, isliye shoot light ki taraf mudta hai.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch7": [
+  {
+   "q": "Rhizopus (bread mould) kaise reproduce karta hai?",
+   "opts": [
+    "Binary fission se",
+    "Spore formation se",
+    "Budding se",
+    "Fragmentation se"
+   ],
+   "a": 1,
+   "why": "Rhizopus spores banata hai jo hawa mein failkar anukool jagah par ugte hain. Binary fission Amoeba mein, budding Hydra/yeast mein hoti hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Phool ka male reproductive part hai:",
+   "opts": [
+    "Carpel (stigma, style, ovary)",
+    "Stamen (anther + filament)",
+    "Ovule",
+    "Petal"
+   ],
+   "a": 1,
+   "why": "Stamen (anther + filament) male part hai jo pollen grains banata hai; carpel female part hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Fertilisation ke baad ovule aur ovary kya banti hain?",
+   "opts": [
+    "Ovule -> fal, ovary -> beej",
+    "Ovule -> beej, ovary -> fal",
+    "Dono beej ban jaate hain",
+    "Dono fal ban jaate hain"
+   ],
+   "a": 1,
+   "why": "Fertilisation ke baad ovule beej (seed) aur ovary fal (fruit) banti hai; andar zygote se embryo banta hai.",
+   "level": "medium"
+  },
+  {
+   "q": "Insaan mein fertilisation kahan hota hai?",
+   "opts": [
+    "Uterus mein",
+    "Ovary mein",
+    "Oviduct (fallopian tube) mein",
+    "Vagina mein"
+   ],
+   "a": 2,
+   "why": "Egg aur sperm oviduct mein milte hain; embryo baad mein uterus mein implant hokar pallta hai.",
+   "level": "medium"
+  },
+  {
+   "q": "Testes scrotum mein body ke bahar kyun hote hain?",
+   "opts": [
+    "Sperm ko jaldi bahar bhejne ke liye",
+    "Sperm banne ke liye body se thoda kam temperature chahiye",
+    "Testosterone ko garam rakhne ke liye",
+    "Urethra ke paas hone ke liye"
+   ],
+   "a": 1,
+   "why": "Sperm banne ke liye body temperature se thoda kam temperature zaroori hai, isliye testes scrotum mein hote hain.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch8": [
+  {
+   "q": "Mendel ne apne experiments ke liye kaun sa paudha chuna tha?",
+   "opts": [
+    "Gulab",
+    "Matar (pea)",
+    "Gehun",
+    "Surajmukhi"
+   ],
+   "a": 1,
+   "why": "Gregor Mendel ne matar (pea) ke paudhon par kaam kiya aur 7 contrasting traits chune, jaise tall/short, round/wrinkled.",
+   "level": "easy"
+  },
+  {
+   "q": "Monohybrid cross (Tt x Tt) ke F2 ka phenotypic ratio hai:",
+   "opts": [
+    "1:2:1",
+    "9:3:3:1",
+    "3:1",
+    "1:1"
+   ],
+   "a": 2,
+   "why": "F2 mein phenotype ratio 3 Tall : 1 Short hota hai; genotype ratio 1 TT : 2 Tt : 1 tt hota hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Dihybrid cross ke F2 ka ratio 9:3:3:1 batata hai ki:",
+   "opts": [
+    "Sab traits linked hote hain",
+    "Alag traits independently inherit hote hain",
+    "Sirf dominant traits aate hain",
+    "Traits sirf maa se aate hain"
+   ],
+   "a": 1,
+   "why": "9:3:3:1 ratio se pata chalta hai ki alag traits swatantra roop se (independently) inherit hote hain.",
+   "level": "medium"
+  },
+  {
+   "q": "Genotype aur phenotype mein fark kya hai?",
+   "opts": [
+    "Dono same hain",
+    "Genotype genes ka combination (Tt), phenotype dikhne wala roop (Tall)",
+    "Phenotype genes hain, genotype dikhai deta hai",
+    "Genotype sirf dominant traits ka naam hai"
+   ],
+   "a": 1,
+   "why": "Genotype genes ka combination hai (TT, Tt, tt); phenotype uska dikhne wala roop hai (jaise Tall ya Short).",
+   "level": "medium"
+  },
+  {
+   "q": "Insaan mein bacche ka sex kaun tay karta hai?",
+   "opts": [
+    "Maa ka egg",
+    "Pita ka sperm (X ya Y)",
+    "Dono milkar barabar",
+    "Environment"
+   ],
+   "a": 1,
+   "why": "Eggs sab X hote hain; sperm X ya Y hota hai. X sperm se ladki (XX), Y sperm se ladka (XY) - isliye sex pita ke sperm se tay hota hai, maa se nahi.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch13": [
+  {
+   "q": "Ecosystem mein decomposers ka kaam hai:",
+   "opts": [
+    "Photosynthesis karna",
+    "Marre hue jeev todkar nutrients mitti ko lautaana",
+    "Herbivores ko khana",
+    "Ozone banana"
+   ],
+   "a": 1,
+   "why": "Bacteria aur fungi jaise decomposers marre hue jeev aur kachra todkar nutrients wapas mitti mein daalte hain - safai karmi.",
+   "level": "easy"
+  },
+  {
+   "q": "10% law ke hisaab se 1000 J energy producers par ho to tertiary consumers ko kitni milegi?",
+   "opts": [
+    "100 J",
+    "10 J",
+    "1 J",
+    "1000 J"
+   ],
+   "a": 2,
+   "why": "Har level par ~10% transfer: 1000 J -> 100 J (primary) -> 10 J (secondary) -> 1 J (tertiary).",
+   "level": "medium"
+  },
+  {
+   "q": "Ozone layer ko nuksan pahunchane wale main chemicals hain:",
+   "opts": [
+    "CO2",
+    "CFC",
+    "O2",
+    "Nitrogen"
+   ],
+   "a": 1,
+   "why": "CFC (refrigerators, aerosol sprays) stratosphere ki ozone (O3) ko kam karte hain; 1987 mein UNEP ke tahat CFC control ka agreement hua.",
+   "level": "easy"
+  },
+  {
+   "q": "Kaun sa non-biodegradable waste hai?",
+   "opts": [
+    "Sabzi ke chhilke",
+    "Kagaz",
+    "Plastic",
+    "Kapda"
+   ],
+   "a": 2,
+   "why": "Plastic, glass, DDT, metal aasani se nahi tootte - ye non-biodegradable hain aur mitti-paani pradushit karte hain.",
+   "level": "easy"
+  },
+  {
+   "q": "Biomagnification ka matlab hai:",
+   "opts": [
+    "Food chain mein neeche jaane par energy badhna",
+    "Harmful chemical ka food chain mein upar jaate jaate zyada jama hona",
+    "Paudhon ka tez badhna",
+    "Decomposers ka badhna"
+   ],
+   "a": 1,
+   "why": "Harmful chemicals (jaise DDT) food chain mein upar jaate jaate zyada jama hote hain, isliye top consumer (insaan) mein sabse zyada hote hain.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch9": [
+  {
+   "q": "Concave mirror ka radius of curvature 30 cm hai. Uski focal length kitni hai?",
+   "opts": [
+    "30 cm",
+    "60 cm",
+    "15 cm",
+    "10 cm"
+   ],
+   "a": 2,
+   "why": "f = R/2 = 15 cm (sign convention mein concave mirror ki f negative: -15 cm).",
+   "level": "easy"
+  },
+  {
+   "q": "Gaadi ke rear-view mirror mein convex mirror kyun use hota hai?",
+   "opts": [
+    "Image real banti hai",
+    "Image seedhi, chhoti aur field of view bada hota hai",
+    "Image bahut badi banti hai",
+    "Light zyada tez dikhti hai"
+   ],
+   "a": 1,
+   "why": "Convex mirror hamesha virtual, seedha aur chhota image banata hai aur bada field of view deta hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Light rarer medium se denser medium mein jaate waqt:",
+   "opts": [
+    "Normal se door mudti hai",
+    "Normal ki taraf mudti hai",
+    "Seedhi chalti rehti hai",
+    "Wapas reflect ho jaati hai"
+   ],
+   "a": 1,
+   "why": "Rarer se denser jaane par speed kam hoti hai aur ray normal ki taraf mudti hai; denser se rarer mein normal se door.",
+   "level": "easy"
+  },
+  {
+   "q": "Refractive index ka formula hai:",
+   "opts": [
+    "n = v/c",
+    "n = c/v",
+    "n = f/R",
+    "n = sin r / sin i"
+   ],
+   "a": 1,
+   "why": "n = c/v, jahan c vacuum mein light ki speed (3 x 10^8 m/s) aur v medium mein speed hai. n jitna zyada, medium utna denser.",
+   "level": "medium"
+  },
+  {
+   "q": "Ek lens ki power 2 D hai. Uski focal length kitni hai?",
+   "opts": [
+    "2 m",
+    "0.5 m (50 cm)",
+    "20 cm",
+    "1 m"
+   ],
+   "a": 1,
+   "why": "P = 1/f (f meter mein), isliye f = 1/2 = 0.5 m = 50 cm.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch10": [
+  {
+   "q": "Normal insaani aankh ka near point lagbhag kitna hota hai?",
+   "opts": [
+    "10 cm",
+    "25 cm",
+    "50 cm",
+    "Infinity"
+   ],
+   "a": 1,
+   "why": "Normal aankh ka near point lagbhag 25 cm aur far point infinity hota hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Myopia (door ki cheez na dikhna) kis lens se theek hota hai?",
+   "opts": [
+    "Convex lens",
+    "Concave lens",
+    "Bifocal lens",
+    "Cylindrical lens"
+   ],
+   "a": 1,
+   "why": "Myopia mein image retina ke aage banti hai; concave lens se theek hota hai. Hypermetropia mein convex lens lagta hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Eye lens ki focal length kaun badalta hai?",
+   "opts": [
+    "Iris",
+    "Pupil",
+    "Ciliary muscles",
+    "Optic nerve"
+   ],
+   "a": 2,
+   "why": "Ciliary muscles lens ki curvature badalte hain (accommodation), jisse door aur paas ki cheezein retina par focus hoti hain.",
+   "level": "easy"
+  },
+  {
+   "q": "Prism mein white light ke dispersion mein sabse zyada mudne wala colour hai:",
+   "opts": [
+    "Red",
+    "Green",
+    "Violet",
+    "Yellow"
+   ],
+   "a": 2,
+   "why": "Violet sabse zyada aur red sabse kam mudta hai - isliye spectrum VIBGYOR mein violet sabse neeche.",
+   "level": "medium"
+  },
+  {
+   "q": "Aasmaan neela kyun dikhta hai?",
+   "opts": [
+    "Blue light zyada scatter hoti hai",
+    "Red light zyada scatter hoti hai",
+    "Ocean ka reflection",
+    "Ozone layer ki wajah se"
+   ],
+   "a": 0,
+   "why": "Chhote particles chhoti wavelength (blue) ko zyada bikherte hain. Isi liye sunrise laal (blue bikhar jaati) aur danger signals laal (kam scatter) hain.",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch11": [
+  {
+   "q": "2 A ki current 10 s tak chale to kitna charge flow hoga?",
+   "opts": [
+    "5 C",
+    "20 C",
+    "0.2 C",
+    "12 C"
+   ],
+   "a": 1,
+   "why": "Q = I x t = 2 x 10 = 20 C.",
+   "level": "easy"
+  },
+  {
+   "q": "10 ohm ke resistor par 5 V lagane par current kitni hogi?",
+   "opts": [
+    "2 A",
+    "50 A",
+    "0.5 A",
+    "15 A"
+   ],
+   "a": 2,
+   "why": "Ohm's law: I = V/R = 5/10 = 0.5 A.",
+   "level": "easy"
+  },
+  {
+   "q": "6 ohm aur 3 ohm ke resistors parallel mein hain. Equivalent resistance?",
+   "opts": [
+    "9 ohm",
+    "2 ohm",
+    "3 ohm",
+    "4.5 ohm"
+   ],
+   "a": 1,
+   "why": "1/Rp = 1/6 + 1/3 = 1/2, to Rp = 2 ohm. Parallel mein total sabse chhote resistor se bhi kam hota hai.",
+   "level": "medium"
+  },
+  {
+   "q": "Taar ki lambai badhane par uska resistance:",
+   "opts": [
+    "Kam hota hai",
+    "Badh jata hai",
+    "Same rehta hai",
+    "Zero ho jaata hai"
+   ],
+   "a": 1,
+   "why": "R = rho l / A: lambai badhao to R badhta hai; moti taar (zyada A) mein R kam.",
+   "level": "easy"
+  },
+  {
+   "q": "100 W ka bulb 10 ghante chale to kitni bijli (units) lagegi?",
+   "opts": [
+    "10 units",
+    "0.1 unit",
+    "1 unit",
+    "100 units"
+   ],
+   "a": 2,
+   "why": "100 W = 0.1 kW; energy = 0.1 x 10 = 1 kWh = 1 unit. (1 kWh = 3.6 x 10^6 J)",
+   "level": "medium"
+  }
+ ],
+ "class10-science-ch12": [
+  {
+   "q": "Oersted ka experiment kya dikhata hai?",
+   "opts": [
+    "Magnet current banata hai",
+    "Current wala taar magnetic field banata hai",
+    "Field lines cross karti hain",
+    "AC DC se tez hai"
+   ],
+   "a": 1,
+   "why": "Taar mein current chalane se paas ki compass needle hilti hai, matlab current magnetic field banata hai.",
+   "level": "easy"
+  },
+  {
+   "q": "Magnetic field lines kabhi ek doosre ko cross kyun nahi karti?",
+   "opts": [
+    "Wo bahut kamzor hoti hain",
+    "Ek point par field ki do directions nahi ho sakti",
+    "Wo sirf N par hoti hain",
+    "Cross karne par magnet tut jaata hai"
+   ],
+   "a": 1,
+   "why": "Ek point par field ki sirf ek direction ho sakti hai, isliye field lines kabhi cross nahi karti. Lines paas-paas = field tez.",
+   "level": "easy"
+  },
+  {
+   "q": "Fleming's Left-Hand Rule kis liye use hota hai?",
+   "opts": [
+    "Induced current ki direction ke liye",
+    "Field mein current wale taar par force ki direction ke liye",
+    "Fuse ki rating ke liye",
+    "Solenoid ke turns ke liye"
+   ],
+   "a": 1,
+   "why": "Left-hand rule (motor): angootha = Force, tarjani = Field, beech ki ungli = Current. Right-hand rule generator (induced current) ke liye hai.",
+   "level": "medium"
+  },
+  {
+   "q": "DC motor mein split ring (commutator) ka kaam hai:",
+   "opts": [
+    "Current badhana",
+    "Har aadhe chakkar par current ki direction palatna",
+    "Coil ko rokna",
+    "Field kam karna"
+   ],
+   "a": 1,
+   "why": "Split ring har aadhe chakkar par current ki direction palat deta hai taaki coil ek hi direction mein ghoomti rahe.",
+   "level": "medium"
+  },
+  {
+   "q": "India mein ghar ki wiring ke taaron ke sahi colours hain:",
+   "opts": [
+    "Live kaala, neutral laal, earth hara",
+    "Live laal, neutral kaala, earth hara",
+    "Live hara, neutral laal, earth kaala",
+    "Teeno laal"
+   ],
+   "a": 1,
+   "why": "Live laal, neutral kaala, earth hara. Earth wire metal body ko zameen se jodkar shock se bachaata hai; fuse live wire mein lagta hai.",
+   "level": "easy"
+  }
+ ],
+ "class10-maths-ch1": [
+  {
+   "q": "Euclid's division algorithm se HCF(225, 135) kya hoga?",
+   "opts": [
+    "15",
+    "45",
+    "90",
+    "135"
+   ],
+   "a": 1,
+   "why": "225 = 135x1 + 90, 135 = 90x1 + 45, 90 = 45x2 + 0. Jab r = 0 aaye, us step ka divisor HCF hai: 45.",
+   "level": "easy"
+  },
+  {
+   "q": "Do numbers ke liye HCF x LCM ka formula hai:",
+   "opts": [
+    "HCF x LCM = a + b",
+    "HCF x LCM = a x b",
+    "HCF + LCM = a x b",
+    "HCF x LCM = a x b x 2"
+   ],
+   "a": 1,
+   "why": "Sirf DO numbers ke liye HCF(a,b) x LCM(a,b) = a x b. Teen ya zyada numbers ke liye ye nahi hota.",
+   "level": "easy"
+  },
+  {
+   "q": "180 ki prime factorisation hai:",
+   "opts": [
+    "2^2 x 3^2 x 5",
+    "2^3 x 3 x 5",
+    "2 x 3^3 x 5",
+    "2^2 x 3 x 5^2"
+   ],
+   "a": 0,
+   "why": "180 = 2 x 2 x 3 x 3 x 5 = 2^2 x 3^2 x 5. Fundamental Theorem of Arithmetic kehta hai ye factorisation unique hai.",
+   "level": "medium"
+  },
+  {
+   "q": "p/q (lowest terms) ka decimal expansion terminating kab hota hai?",
+   "opts": [
+    "Jab q odd ho",
+    "Jab q = 2^m x 5^n ho",
+    "Jab q prime ho",
+    "Jab p chhota ho"
+   ],
+   "a": 1,
+   "why": "Terminating tabhi jab denominator ki prime factorisation sirf 2^m x 5^n ho (jaise 7/8 = 0.875). Warna non-terminating repeating.",
+   "level": "medium"
+  },
+  {
+   "q": "Kaun sa statement sahi hai?",
+   "opts": [
+    "Do irrationals ka sum hamesha irrational hota hai",
+    "Rational + irrational hamesha irrational hota hai",
+    "pi rational hai",
+    "sqrt(2) = 1.414 exactly"
+   ],
+   "a": 1,
+   "why": "Rational + irrational (aur rational x non-zero irrational) hamesha irrational. Lekin do irrationals ka product rational ho sakta hai: sqrt(2) x sqrt(2) = 2.",
+   "level": "medium"
+  }
+ ],
+ "class10-maths-ch2": [
+  {
+   "q": "x^2 - 5x + 6 ke zeros kya hain?",
+   "opts": [
+    "5 aur 6",
+    "2 aur 3",
+    "-2 aur -3",
+    "1 aur 6"
+   ],
+   "a": 1,
+   "why": "(x-2)(x-3) = 0, to zeros 2 aur 3. Sum = 5 = -(-5)/1, product = 6.",
+   "level": "easy"
+  },
+  {
+   "q": "Quadratic ax^2 + bx + c ke zeros ka sum hota hai:",
+   "opts": [
+    "b/a",
+    "-b/a",
+    "c/a",
+    "-c/a"
+   ],
+   "a": 1,
+   "why": "Sum = -b/a (minus yaad rakho), product = c/a.",
+   "level": "easy"
+  },
+  {
+   "q": "Zeros ka sum 3 aur product -4 ho to quadratic polynomial hoga:",
+   "opts": [
+    "x^2 + 3x - 4",
+    "x^2 - 3x - 4",
+    "x^2 - 3x + 4",
+    "x^2 + 3x + 4"
+   ],
+   "a": 1,
+   "why": "Polynomial = x^2 - (sum)x + (product) = x^2 - 3x - 4.",
+   "level": "medium"
+  },
+  {
+   "q": "Graph par polynomial ka zero kahan milta hai?",
+   "opts": [
+    "Jahan curve y-axis ko kaate",
+    "Jahan curve x-axis ko kaate ya chhooye",
+    "Origin par",
+    "Curve ke sabse unche point par"
+   ],
+   "a": 1,
+   "why": "Zero woh k hai jisse p(k) = 0 - graph par wahi points jahan curve x-axis ko kaatta ya chhoota hai.",
+   "level": "easy"
+  },
+  {
+   "q": "x^2 + 1 ke kitne real zeros hain?",
+   "opts": [
+    "2",
+    "1",
+    "0",
+    "Infinite"
+   ],
+   "a": 2,
+   "why": "x^2 + 1 ka graph x-axis ko nahi kaatta (hamesha upar), isliye 0 real zeros.",
+   "level": "medium"
+  }
+ ],
+ "class10-maths-ch3": [
+  {
+   "q": "2x + 3y = 5 aur 4x + 6y = 10 ke kitne solutions hain?",
+   "opts": [
+    "Exactly 1",
+    "Koi nahi",
+    "Infinite",
+    "2"
+   ],
+   "a": 2,
+   "why": "Ratios 2/4 = 3/6 = 5/10 = 1/2, teeno barabar - lines coincident hain, infinite solutions (consistent dependent).",
+   "level": "easy"
+  },
+  {
+   "q": "a1/a2 = b1/b2 ≠ c1/c2 ho to lines aur solutions kaise honge?",
+   "opts": [
+    "Intersecting, 1 solution",
+    "Parallel, koi solution nahi",
+    "Coincident, infinite",
+    "Intersecting, 2 solutions"
+   ],
+   "a": 1,
+   "why": "Ye condition parallel lines ki hai - koi common point nahi, isliye inconsistent (no solution).",
+   "level": "easy"
+  },
+  {
+   "q": "x + y = 5 aur x - y = 1 ka hal hai:",
+   "opts": [
+    "x = 2, y = 3",
+    "x = 3, y = 2",
+    "x = 4, y = 1",
+    "x = 3, y = 3"
+   ],
+   "a": 1,
+   "why": "Substitution: x = 5 - y, to (5-y) - y = 1, y = 2, x = 3. Dono equations mein check karo.",
+   "level": "medium"
+  },
+  {
+   "q": "Do numbers ka sum 20 aur difference 4 hai. Numbers hain:",
+   "opts": [
+    "14 aur 6",
+    "12 aur 8",
+    "16 aur 4",
+    "10 aur 10"
+   ],
+   "a": 1,
+   "why": "x + y = 20, x - y = 4. Jodo: 2x = 24, x = 12, y = 8.",
+   "level": "medium"
+  },
+  {
+   "q": "Cross-multiplication formula lagane se pehle kya karna chahiye?",
+   "opts": [
+    "x ko 0 maan lo",
+    "Dono equations ko = 0 form mein likho",
+    "Graph banao",
+    "y ko hata do"
+   ],
+   "a": 1,
+   "why": "Equations ko pehle a1x + b1y + c1 = 0 form mein likho, c ka sign dhyan se lo, tab formula lagao.",
+   "level": "medium"
+  }
+ ],
+ "class10-maths-ch4": [
+  {
+   "q": "x^2 - 5x + 6 = 0 ke roots hain:",
+   "opts": [
+    "5 aur 6",
+    "2 aur 3",
+    "-2 aur -3",
+    "1 aur 6"
+   ],
+   "a": 1,
+   "why": "Middle term todo: x^2 - 2x - 3x + 6 = (x-2)(x-3) = 0, to x = 2 aur x = 3.",
+   "level": "easy"
+  },
+  {
+   "q": "Quadratic equation ax^2 + bx + c = 0 ke roots ka formula hai:",
+   "opts": [
+    "x = (-b ± sqrt(b^2 - 4ac)) / 2a",
+    "x = (b ± sqrt(b^2 - 4ac)) / 2a",
+    "x = (-b ± sqrt(b^2 + 4ac)) / 2a",
+    "x = -b / 2a"
+   ],
+   "a": 0,
+   "why": "Quadratic formula: x = (-b ± sqrt(D)) / 2a jahan D = b^2 - 4ac.",
+   "level": "easy"
+  },
+  {
+   "q": "x^2 + x + 1 = 0 ke roots ki nature kya hai?",
+   "opts": [
+    "Do alag real roots",
+    "Do barabar real roots",
+    "Real roots nahi",
+    "Ek hi root"
+   ],
+   "a": 2,
+   "why": "D = 1 - 4 = -3 < 0. D < 0 ka matlab real roots nahi hote (graph x-axis ko nahi kaatta).",
+   "level": "medium"
+  },
+  {
+   "q": "2x^2 - 7x + 3 = 0 ka discriminant hai:",
+   "opts": [
+    "-25",
+    "25",
+    "73",
+    "1"
+   ],
+   "a": 1,
+   "why": "D = b^2 - 4ac = 49 - 24 = 25 > 0, isliye do alag real roots: x = 3 ya 1/2.",
+   "level": "medium"
+  },
+  {
+   "q": "Do consecutive positive numbers ka product 42 hai. Numbers hain:",
+   "opts": [
+    "5 aur 6",
+    "6 aur 7",
+    "7 aur 8",
+    "4 aur 5"
+   ],
+   "a": 1,
+   "why": "x(x+1) = 42, x^2 + x - 42 = 0, (x+7)(x-6) = 0. Negative root (-7) hatao, x = 6. Numbers 6 aur 7.",
+   "level": "medium"
+  }
+ ],
+ "class10-maths-ch5": [
+  {
+   "q": "AP 2, 5, 8, ... ka 15th term kya hai?",
+   "opts": [
+    "44",
+    "42",
+    "47",
+    "40"
+   ],
+   "a": 0,
+   "why": "a = 2, d = 3. a15 = a + 14d = 2 + 42 = 44.",
+   "level": "easy"
+  },
+  {
+   "q": "AP ka n-th term ka formula hai:",
+   "opts": [
+    "a + nd",
+    "a + (n - 1)d",
+    "n(a + d)",
+    "a x d^n"
+   ],
+   "a": 1,
+   "why": "an = a + (n - 1)d. (n - 1) lagta hai, n nahi - common mistake.",
+   "level": "easy"
+  },
+  {
+   "q": "Pehle 20 natural numbers ka sum kitna hai?",
+   "opts": [
+    "190",
+    "200",
+    "210",
+    "220"
+   ],
+   "a": 2,
+   "why": "S = n/2 (a + l) = 20/2 x (1 + 20) = 210.",
+   "level": "medium"
+  },
+  {
+   "q": "AP 3, 7, 11, ... mein 99 kaunsa pad hai?",
+   "opts": [
+    "20th",
+    "22nd",
+    "25th",
+    "AP mein nahi hai"
+   ],
+   "a": 2,
+   "why": "99 = 3 + (n-1)4, to n - 1 = 24, n = 25. n whole number aaya, matlab 99 25th pad hai.",
+   "level": "medium"
+  },
+  {
+   "q": "AP 5, 9, 13 ke pehle 10 padon ka sum hai:",
+   "opts": [
+    "210",
+    "220",
+    "230",
+    "240"
+   ],
+   "a": 2,
+   "why": "S10 = 10/2 [2x5 + 9x4] = 5 x 46 = 230.",
+   "level": "medium"
+  }
+ ],
+ "class10-maths-ch6": [
+  {
+   "q": "Do similar triangles ki sides ka ratio 2:3 hai. Unke areas ka ratio hoga:",
+   "opts": [
+    "2:3",
+    "4:9",
+    "3:2",
+    "8:27"
+   ],
+   "a": 1,
+   "why": "Areas ka ratio = sides ke ratio ka square: (2/3)^2 = 4/9.",
+   "level": "easy"
+  },
+  {
+   "q": "Triangle ABC mein DE || BC hai, AD = 2, DB = 3, AE = 4. EC kitna hoga?",
+   "opts": [
+    "5",
+    "6",
+    "8",
+    "3"
+   ],
+   "a": 1,
+   "why": "BPT (Thales): AD/DB = AE/EC, to 2/3 = 4/EC, EC = 6.",
+   "level": "easy"
+  },
+  {
+   "q": "Right triangle ki do sides 3 aur 4 hain. Hypotenuse hai:",
+   "opts": [
+    "5",
+    "6",
+    "7",
+    "12"
+   ],
+   "a": 0,
+   "why": "c = sqrt(9 + 16) = sqrt(25) = 5. (3, 4, 5 ek famous triplet hai.)",
+   "level": "easy"
+  },
+  {
+   "q": "Kya sides 6, 8, 10 right triangle banati hain?",
+   "opts": [
+    "Nahi",
+    "Haan, kyunki 36 + 64 = 100",
+    "Sirf agar 10 hypotenuse na ho",
+    "Pata nahi chal sakta"
+   ],
+   "a": 1,
+   "why": "Converse of Pythagoras: 6^2 + 8^2 = 36 + 64 = 100 = 10^2, to right triangle hai, 10 ke samne 90 degree.",
+   "level": "medium"
+  },
+  {
+   "q": "Do similar triangles ke areas 16 aur 25 hain. Corresponding sides ka ratio hai:",
+   "opts": [
+    "16:25",
+    "4:5",
+    "5:4",
+    "256:625"
+   ],
+   "a": 1,
+   "why": "Sides ka ratio = areas ke ratio ka square root: sqrt(16/25) = 4/5.",
+   "level": "medium"
+  }
+ ]
+}

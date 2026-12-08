@@ -1,0 +1,645 @@
+{
+ "chapters": {
+  "class10-science-ch1": {
+   "revision": [
+    "Chemical reaction: naya padarth banta hai (colour change, gas, precipitate, temperature ya state change se pehchano).",
+    "Combination: A + B -> AB. Decomposition: AB -> A + B (thermal, electrolytic, photolytic).",
+    "Displacement: zyada reactive element kam reactive ko hata deta hai. Double displacement: ions ki adla-badli, precipitate banta hai.",
+    "Oxidation: oxygen gain / hydrogen loss. Reduction: oxygen loss / hydrogen gain. Dono saath ho to redox.",
+    "Exothermic: heat nikalti hai (jalna, respiration). Endothermic: heat absorb hoti hai.",
+    "Corrosion: dhatu ka dheere-dheere kharab hona (lohe par rust Fe2O3.xH2O). Rancidity: tel/chikne padarth ka hawa me kharab hona."
+   ],
+   "keypoints": [
+    {
+     "term": "Chemical equation",
+     "def": "Reaction ko symbols aur formulae mein likhna; word equation pehle, phir skeleton, phir balanced."
+    },
+    {
+     "term": "Balanced equation",
+     "def": "Dono side har element ke atoms barabar - Law of Conservation of Mass."
+    },
+    {
+     "term": "Precipitate",
+     "def": "Double displacement mein bana na-ghulne wala solid (jaise BaSO4)."
+    },
+    {
+     "term": "Oxidising agent",
+     "def": "Jo doosre ko oxidise kare (khud reduce ho). Reducing agent: jo doosre ko reduce kare."
+    }
+   ],
+   "important": [
+    {
+     "q": "Balanced chemical equation kyon zaroori hai?",
+     "a": "Kyunki mass conserve hota hai - dono side har element ke atoms barabar hone chahiye."
+    },
+    {
+     "q": "Combination aur decomposition reaction mein antar, ek-ek example.",
+     "a": "Combination: 2 ya zyada se 1 product (CaO+H2O->Ca(OH)2). Decomposition: 1 se zyada products (CaCO3->CaO+CO2)."
+    },
+    {
+     "q": "Chips ke packet mein nitrogen kyon bharte hain?",
+     "a": "Taaki chips oxygen se react karke rancid (khatta/basbadu) na ho jaye."
+    }
+   ]
+  },
+  "class10-science-ch2": {
+   "revision": [
+    "pH scale 0-14: 7 neutral, kam acidic, zyada basic. Universal indicator se pH mapta hai.",
+    "Acid + metal -> salt + H2 gas. Acid + metal carbonate -> salt + H2O + CO2.",
+    "Neutralisation: acid + base -> salt + water.",
+    "Chlor-alkali: brine ke electrolysis se NaOH, Cl2, H2. NaOH se bleaching powder (CaOCl2) banta hai.",
+    "Baking soda NaHCO3; washing soda Na2CO3.10H2O; POP CaSO4.1/2H2O.",
+    "Acidic/basic salts aur unka pH: strong acid + weak base ka salt acidic, weak acid + strong base ka salt basic."
+   ],
+   "keypoints": [
+    {
+     "term": "Indicator",
+     "def": "Jo acid/base mein rang badle - litmus, turmeric (base me red), phenolphthalein, methyl orange."
+    },
+    {
+     "term": "Neutralisation",
+     "def": "Acid + base -> salt + water. Antacid isi se kaam karta hai."
+    },
+    {
+     "term": "pH",
+     "def": "Solution ki acidity/basicity ka map; 7 neutral, <7 acid, >7 base."
+    },
+    {
+     "term": "Water of crystallisation",
+     "def": "Crystal mein juda paani ke molecules, jaise CuSO4.5H2O, Na2CO3.10H2O."
+    }
+   ],
+   "important": [
+    {
+     "q": "Tooth decay pH se kaise juda hai?",
+     "a": "Muh ka pH 5.5 se neeche jane par enamel corrode hota hai; toothpaste (basic) ise neutralise karta hai."
+    },
+    {
+     "q": "Bleaching powder ka formula, banane ki vidhi aur 2 upyog.",
+     "a": "CaOCl2; Cl2 ko sookhi slaked lime Ca(OH)2 par chalane se. Upyog: kapda bleach, paani disinfect."
+    },
+    {
+     "q": "Washing soda aur baking soda mein antar.",
+     "a": "Washing soda Na2CO3.10H2O (cleaning, glass); baking soda NaHCO3 (cooking, antacid, soda-acid extinguisher)."
+    }
+   ]
+  },
+  "class10-science-ch3": {
+   "revision": [
+    "Metals: lustrous, malleable, ductile, conductors; oxides mostly basic. Non-metals: opposite, oxides acidic.",
+    "Reactivity series: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au.",
+    "Na/K itne reactive ki kerosene mein store karte hain. Au/Pt sabse kam reactive.",
+    "Al2O3 aur ZnO amphoteric oxides hain (acid + base dono se react).",
+    "Ionic compound: metal + non-metal ke beech electron transfer (jaise NaCl, MgCl2, Na2O).",
+    "Corrosion: Fe rust (Fe2O3.xH2O), Cu green coating, Ag blackening. Bachav: paint, oil, galvanisation, alloy."
+   ],
+   "keypoints": [
+    {
+     "term": "Malleability",
+     "def": "Chadra banana - gold sabse zyada malleable."
+    },
+    {
+     "term": "Ductility",
+     "def": "Wire khinchne ki kshamata - gold/platinum top."
+    },
+    {
+     "term": "Amphoteric oxide",
+     "def": "Jo acid aur base dono se react kare - Al2O3, ZnO."
+    },
+    {
+     "term": "Alloy",
+     "def": "Do ya zyada metals (ya metal+non-metal) ka homogeneous mixture - steel, brass, bronze."
+    }
+   ],
+   "important": [
+    {
+     "q": "Sodium ko kerosene mein kyon rakhte hain?",
+     "a": "Ye hawa ke oxygen aur moisture se itni tezi se react karta hai ki aag pakad sakta hai."
+    },
+    {
+     "q": "Metal aur non-metal ke 3 physical differences.",
+     "a": "Metals: lustrous, malleable/ductile, conductors. Non-metals: dull, brittle, insulators (graphite exception)."
+    },
+    {
+     "q": "Ionic bond kaise banta hai? Example.",
+     "a": "Metal electron deta hai, non-metal leta hai - ions ke beech strong attraction, jaise Na+ Cl- -> NaCl."
+    }
+   ]
+  },
+  "class10-science-ch4": {
+   "revision": [
+    "Carbon: 4 valence electrons, electron share karta hai = covalent bond (dete/lete nahi).",
+    "Do khaas khoobiyan: Catenation (khud se chain/branch/ring) + Tetravalency (4 bonds).",
+    "Covalent compounds: low MP/BP, bad conductors, organic solvents mein ghulte hain.",
+    "Allotropes: Diamond (3D rigid, hardest, insulator), Graphite (layers, soft, conductor), Fullerene C-60 (football shape).",
+    "Hydrocarbons: saturated = alkane CnH2n+2 (single bonds), unsaturated = alkene CnH2n (double), alkyne CnH2n-2 (triple).",
+    "Methane CH4, Ethane C2H6 / Ethene C2H4 / Ethyne C2H2 yaad rakho."
+   ],
+   "keypoints": [
+    "Covalent bond: do atoms ke beech electron sharing se bana bond.",
+    "Catenation: kisi element ke atoms ka aapas mein judkar chain, branch ya ring banana; carbon mein sabse zyada.",
+    "Tetravalency: carbon ki 4 covalent bonds banane ki kshamata.",
+    "Allotropes: same element ke alag physical forms (diamond, graphite, fullerene).",
+    "Saturated hydrocarbon: sirf single bonds (alkane). Unsaturated: double/triple bond (alkene/alkyne).",
+    "Isomerism idea: same formula, alag structure (aage ke topics mein detail)."
+   ],
+   "important": [
+    "Carbon ionic bond kyun nahi banata? C4+ ya C4- banana energetically mushkil hai, isliye share karta hai. (3 marks)",
+    "Diamond aur graphite ki structure aur properties compare karo; graphite conductor kyun hai? (3-5 marks)",
+    "Alkane, alkene, alkyne ke general formulas aur har ek ke 2 examples likho. (3 marks)",
+    "Catenation aur tetravalency define karke carbon ke compounds ki variety samjhao. (3 marks)",
+    "Covalent compounds ke 3 characteristics likho. (2 marks)"
+   ]
+  },
+  "class10-science-ch5": {
+   "revision": [
+    "Life processes: nutrition, respiration, transportation, excretion - jeevit rehne ke liye lagatar chalte hain.",
+    "Photosynthesis: 6CO2 + 12H2O -> (chlorophyll + sunlight) C6H12O6 + 6O2 + 6H2O. Chloroplast mein hoti hai.",
+    "Respiration: glucose -> pyruvate (cytoplasm) -> aerobic: CO2 + H2O + zyada ATP (mitochondria); anaerobic: ethanol + CO2 (yeast) ya lactic acid (muscle).",
+    "Digestion: mouth (amylase) -> stomach (HCl + pepsin) -> small intestine (bile + enzymes, villi se absorption) -> large intestine (paani).",
+    "Double circulation: blood ek chakkar mein heart se 2 baar guzarta hai; oxygenated aur deoxygenated blood alag.",
+    "Xylem paani+minerals (transpiration pull), phloem food (translocation, ATP). Excretion: nephron (filtration + reabsorption)."
+   ],
+   "keypoints": [
+    "Autotrophic nutrition: khud food banana (paudhe). Heterotrophic: doosron se lena (holozoic, saprophytic, parasitic).",
+    "Stomata: patton ke chhote chhed gas exchange aur transpiration ke liye; guard cells kholte-band karte hain.",
+    "ATP: energy ki currency. Aerobic respiration mein sabse zyada ATP banta hai.",
+    "Haemoglobin RBC mein oxygen le jaata hai. Arteries heart se door, veins heart ki taraf (valves ke saath).",
+    "Nephrons kidney ki functional unit hain: glomerulus + Bowman's capsule + tubule.",
+    "Dialysis: kidney fail hone par blood saaf karne ka artificial tareeka."
+   ],
+   "important": [
+    "Photosynthesis ki balanced equation aur uske steps likho; zaroori cheezein batao. (3-5 marks)",
+    "Aerobic aur anaerobic respiration ka fark (yeast aur muscle dono cases). (3 marks)",
+    "Human digestive system ka diagram banao aur har ang ka kaam likho. (5 marks)",
+    "Double circulation kya hai? Flow chart ke saath samjhao. (3-5 marks)",
+    "Xylem aur phloem mein fark; nephron ki structure aur kaam. (3 marks)"
+   ]
+  },
+  "class10-science-ch6": {
+   "revision": [
+    "Control: nervous system (tez) + hormones (dheere, lambe samay tak).",
+    "Signal flow: receptor -> sensory neuron -> brain/spinal cord -> motor neuron -> effector (muscle/gland).",
+    "Reflex arc: receptor -> sensory neuron -> spinal cord -> motor neuron -> muscle; bina soche tez response.",
+    "Brain: fore-brain (sochna, yaad), mid-brain (aankh/kaan reflexes), hind-brain - cerebellum (balance), medulla (heartbeat, saans, BP).",
+    "Plant tropisms: photo (light), geo (gravity), hydro (paani), chemo (chemical). Auxin shoot ka phototropism karata hai.",
+    "Hormones: insulin (diabetes), thyroxin (iodine kami = goitre), growth hormone (dwarfism/gigantism), adrenaline (fight or flight)."
+   ],
+   "keypoints": [
+    "Neuron ke hisse: dendrite (pakadta), cell body (process), axon (door tak le jaata), synapse (gap, chemical se aage).",
+    "Reflex action spinal cord se hota hai taaki time bache; brain ko baad mein pata chalta hai.",
+    "Brain skull mein cerebrospinal fluid mein surakshit; spinal cord vertebral column mein.",
+    "Auxin: cell ko lamba karta hai; light ki opposite side jama hokar shoot ko light ki taraf modta hai.",
+    "Abscisic acid growth rokta hai; gibberellin stem growth, cytokinin cell division.",
+    "Feedback mechanism: blood sugar badhne par insulin nikalta hai, kam hone par band."
+   ],
+   "important": [
+    "Reflex arc ka labelled flow chart banao aur reflex action ki definition do. (3-5 marks)",
+    "Brain ke mukhya hisse aur unke kaam ki table likho. (3-5 marks)",
+    "Phototropism auxin ke saath samjhao; plant hormones ki table (auxin, gibberellin, cytokinin, ABA). (3-5 marks)",
+    "Gland-hormone-kaam table likho (pituitary, thyroid, pancreas, adrenal); goitre aur diabetes ke karan. (5 marks)",
+    "Synapse kya hai aur impulse wahan kaise cross hota hai? (2-3 marks)"
+   ]
+  },
+  "class10-science-ch7": {
+   "revision": [
+    "Asexual: ek parent, gametes nahi, offspring lagbhag clone. Sexual: do parents, gamete fusion, variation zyada.",
+    "Asexual tarike: binary fission (Amoeba), multiple fission (Plasmodium), fragmentation (Spirogyra), regeneration (Planaria), budding (Hydra, yeast), spores (Rhizopus), vegetative (aloo, Bryophyllum).",
+    "Phool: stamen = male (anther + filament, pollen), carpel = female (stigma, style, ovary mein ovule).",
+    "Pollination: pollen stigma tak (self/cross). Fertilisation: male gamete + ovule -> zygote. Ovule -> beej, ovary -> fal.",
+    "Human: testes sperm+testosterone (scrotum mein, thanda), ovary egg+hormones; fertilisation oviduct mein, embryo uterus mein, placenta se poshan.",
+    "Contraception: barrier (condom), pills, Copper-T, vasectomy/tubectomy. Condom STD se bhi bachaata hai."
+   ],
+   "keypoints": [
+    "Reproduction se species chalti hai; DNA copy mein variation evolution ke liye zaroori hai.",
+    "Vegetative propagation se seedless paudhe (kela, santra) ugte hain aur jaldi phool-fal milta hai.",
+    "Bisexual phool: dono parts (sarson, gulab). Unisexual: sirf ek (papita, tarbooz).",
+    "Menstrual cycle: ovulation -> lining mazboot -> fertilisation na ho to lining tootkar menstruation.",
+    "Placenta: maa se embryo ko oxygen aur poshan, waste bahar.",
+    "Bhrun ka sex pata karna ghair-kanooni hai; female foeticide apradh hai."
+   ],
+   "important": [
+    "Asexual reproduction ke saare tarike examples ke saath table mein likho. (3-5 marks)",
+    "Phool ka labelled diagram banao; stamen aur carpel ke hisse batao. (3-5 marks)",
+    "Pollination aur fertilisation mein fark; fertilisation ke baad kya banta hai (ovule, ovary). (3 marks)",
+    "Human male ya female reproductive system ka labelled diagram aur har hisse ka kaam. (5 marks)",
+    "Menstrual cycle ka flow samjhao; contraception ke tarike aur condom ka double fayda. (3-5 marks)"
+   ]
+  },
+  "class10-science-ch8": {
+   "revision": [
+    "Heredity: traits mata-pita se bacchon mein. Variation: fark - DNA copying ki galtiyon aur sexual reproduction se.",
+    "Mendel: matar ke paudhe, 7 contrasting traits. Dominant F1 mein dikhta, recessive F2 mein wapas.",
+    "Monohybrid (Tt x Tt) F2: phenotype 3:1, genotype 1:2:1. Dihybrid F2: 9:3:3:1 (independent inheritance).",
+    "Terms: genotype (genes, jaise Tt), phenotype (roop, jaise Tall), homozygous (TT/tt), heterozygous (Tt).",
+    "Gene protein banane ki jaankari deta hai; har trait ki 2 copies - ek maa se, ek pita se.",
+    "Sex determination: XX ladki, XY ladka. Egg sab X; sperm X ya Y - sex pita ke sperm se tay, maa se nahi."
+   ],
+   "keypoints": [
+    "Variation species ko badalte environment mein jeene ka mauka deta hai - evolution ki neev.",
+    "Cell -> Nucleus -> Chromosome -> DNA -> Gene (trait ka code).",
+    "F1 mein sab Tt tall kyun? T dominant hai aur Tt mein T dikhta hai.",
+    "Dihybrid 9:3:3:1 ka matlab: traits independently inherit hote hain.",
+    "Insaan mein 23 pair chromosomes: 22 autosomes + 1 sex pair.",
+    "Ladki hone par maa ko doshi thehrana galat hai - sex sperm (pita) se tay hota hai."
+   ],
+   "important": [
+    "Monohybrid cross (Tall x Short) ka Punnett square banao; F1 aur F2 ratios batao. (3-5 marks)",
+    "Dihybrid cross ka F2 ratio 9:3:3:1 samjhao aur uska matlab likho. (3-5 marks)",
+    "Genotype/phenotype, homozygous/heterozygous, dominant/recessive - fark example ke saath. (3 marks)",
+    "Sex determination ka chart banao; bacche ka sex pita ke sperm se kaise tay hota hai? (3-5 marks)",
+    "Heredity aur variation mein fark; variation ke sources aur mahatva. (3 marks)"
+   ]
+  },
+  "class10-science-ch13": {
+   "revision": [
+    "Ecosystem = biotic (jeev) + abiotic (dhoop, paani, mitti) ek jagah par saath.",
+    "Producer (paudhe) -> herbivore -> carnivore. Decomposers (bacteria, fungi) nutrients recycle karte hain.",
+    "Food chain: ghaas -> hiran/tidda -> saanp/mendhak -> baaz/sher. Kai chains milkar food web.",
+    "10% law: har trophic level par sirf ~10% energy aage. Isliye 3-4 levels hi hote hain. Energy ek hi disha mein.",
+    "Ozone (O3) UV rokti hai; CFC se kam hoti hai. 1987 UNEP agreement.",
+    "Biodegradable (chhilke, kagaz) tootte hain; non-biodegradable (plastic, DDT) nahi. Biomagnification: chemical top consumer mein sabse zyada."
+   ],
+   "keypoints": [
+    "Abiotic: dhoop, paani, mitti, hawa, temperature. Biotic: paudhe, jaanwar, bacteria, fungi.",
+    "Decomposers ko safai karmi kehte hain - inke bina kachra jama ho jaata.",
+    "Energy 1000 J (producer) -> 100 J -> 10 J -> 1 J (tertiary).",
+    "Omnivore: insaan, kauwa - dono khate hain.",
+    "Waste kam karne ke 3R: Reduce, Reuse, Recycle; geela-sukha kachra alag.",
+    "Biomagnification se DDT jaisa chemical insaan (top consumer) mein sabse zyada milta hai."
+   ],
+   "important": [
+    "Ecosystem ke biotic aur abiotic components examples ke saath batao. (2-3 marks)",
+    "Food chain ka diagram banao aur 10% law samjhao; levels kam kyun? (3-5 marks)",
+    "Producers, consumers (herbivore/carnivore/omnivore), decomposers - role aur examples. (3 marks)",
+    "Ozone layer ka kaam aur CFC ka asar; 1987 agreement. (3 marks)",
+    "Biodegradable vs non-biodegradable (examples); biomagnification kya hai? (3-5 marks)"
+   ]
+  },
+  "class10-science-ch9": {
+   "revision": [
+    "Reflection laws: i = r; incident, normal, reflected ray ek hi plane mein. Plane mirror: virtual, seedha, same size, laterally inverted.",
+    "f = R/2. Concave mirror: object ki jagah ke hisaab se real/virtual image. Convex mirror: hamesha virtual, seedha, chhota (rear-view).",
+    "Sign convention: doori pole se, right +, left -; concave f negative, convex f positive.",
+    "Mirror formula: 1/v + 1/u = 1/f, m = -v/u. Lens formula: 1/v - 1/u = 1/f, m = v/u.",
+    "Refraction: speed badalne se mudna. Rarer se denser: normal ki taraf. Snell's law: sin i / sin r = constant. n = c/v.",
+    "Convex lens converging (f +), concave lens diverging (f -). Power P = 1/f (meter mein, dioptre D). Convex +, concave -."
+   ],
+   "keypoints": [
+    "Concave mirror uses: torch/headlight, shaving mirror, dentist, solar furnace. Convex: rear-view mirror.",
+    "Object P aur F ke beech (concave) ya F aur O ke beech (convex lens): virtual, seedha, bada image - magnifying glass wala case.",
+    "m negative = ulta (real), m positive = seedha (virtual). |m| > 1 bada, |m| < 1 chhota.",
+    "Refractive index jitna zyada, medium optically utna denser aur light utni dheere.",
+    "Glass slab se emergent ray incident ray ke parallel hoti hai.",
+    "Lenses combine karo to powers add hoti hain."
+   ],
+   "important": [
+    "Concave mirror ke image cases (object C par, F par, P-F ke beech) ray diagrams ke saath. (3-5 marks)",
+    "Convex mirror hamesha virtual, seedha, chhota kyun? Ray diagram banao. (3 marks)",
+    "Mirror formula (1/v + 1/u = 1/f) aur lens formula (1/v - 1/u = 1/f) par numerical: f, u diya ho to v aur m. (3-5 marks)",
+    "Refraction ke laws, Snell's law aur refractive index n = c/v; numerical. (3 marks)",
+    "Power of lens P = 1/f: D diya ho to f nikalo, ya f se D. Signs yaad rakho. (2-3 marks)"
+   ]
+  },
+  "class10-science-ch10": {
+   "revision": [
+    "Eye: cornea -> pupil -> lens -> retina par ulti real image; optic nerve brain tak. Accommodation: ciliary muscles lens ki f badalte hain.",
+    "Near point 25 cm, far point infinity (normal aankh).",
+    "Myopia: door nahi dikhti, image retina ke AAGE -> concave lens. Hypermetropia: paas nahi dikhti, image retina ke PEECHE -> convex lens.",
+    "Presbyopia: budhape mein dono mushkil -> bifocal. Cataract: lens dhundhla -> surgery.",
+    "Dispersion: white light prism mein 7 colours (VIBGYOR); violet sabse zyada, red sabse kam mudta.",
+    "Scattering: blue zyada bikharti (neela aasmaan), sunrise/sunset laal (blue bikhar jaati), danger signals laal. Stars twinkle: atmospheric refraction."
+   ],
+   "keypoints": [
+    "Cornea: zyadatar refraction yahin hota hai. Iris pupil ka size control karta hai.",
+    "Retina par rods aur cones se signal banta hai; optic nerve brain tak le jaati hai.",
+    "Rainbow: baarish ki boondein prism ki tarah - dispersion + total internal reflection + refraction; sun ke opposite side.",
+    "Advance sunrise aur delayed sunset: refraction se ~2 minute ka fark.",
+    "Planets twinkle nahi karte (bade dikhte hain, kai point sources).",
+    "Tyndall effect: colloid particles se light ka bikharna (jungle mein dhoop ki kirnein)."
+   ],
+   "important": [
+    "Human eye ka labelled diagram banao aur har hisse ka kaam likho. (5 marks)",
+    "Myopia aur hypermetropia: karan, image ki jagah aur correction - ray diagrams ke saath. (5 marks)",
+    "Dispersion kya hota hai? Prism ka diagram aur VIBGYOR; red/violet ka fark. (3-5 marks)",
+    "Aasmaan neela aur sunrise laal kyun? Scattering se samjhao. (3 marks)",
+    "Stars twinkle kyun karte hain aur planets kyun nahi? (3 marks)"
+   ]
+  },
+  "class10-science-ch11": {
+   "revision": [
+    "I = Q/t (ampere), V = W/Q (volt). Conventional current + se -, electrons - se +.",
+    "Ohm's law: V = IR (constant temperature). V-I graph seedhi line.",
+    "R = rho l / A: lambi taar R zyada, moti taar R kam. Nichrome (alloy) heater mein - resistivity zyada, jaldi jalta nahi.",
+    "Series: Rs = R1+R2+R3, current same, V baat-ta hai. Parallel: 1/Rp = 1/R1+1/R2, V same, current baat-ti hai; total sabse chhote se bhi kam.",
+    "Heating: H = I2Rt. Power P = VI = I2R = V2/R. 1 kWh = 3.6 x 10^6 J = 1 unit.",
+    "Ammeter series mein, voltmeter parallel mein. Fuse: kam melting point, zyada current par pighalkar circuit todta hai."
+   ],
+   "keypoints": [
+    "1 C = lagbhag 6 x 10^18 electrons.",
+    "Ghar ki wiring parallel mein: har appliance ko same voltage, ek band ho to baaki chalte hain.",
+    "Resistivity material ka gun hai: silver, copper kam; alloys zyada.",
+    "Heating effect ke uses: heater, iron, geyser, bulb, fuse.",
+    "Parallel mein total resistance sabse chhote resistor se bhi kam hota hai.",
+    "kWh mein energy = power (kW) x time (h)."
+   ],
+   "important": [
+    "Ohm's law state karo, V-I graph banao; simple numericals (V=IR). (3 marks)",
+    "R = rho l / A par numericals; resistivity kya hai aur heater mein nichrome kyun? (3 marks)",
+    "Series aur parallel resistors ka equivalent aur current/voltage ka fark; numericals dono par. (3-5 marks)",
+    "Joule's law H = I2Rt aur power P = VI; fuse ka kaam. (3 marks)",
+    "kWh (unit) par numerical: bulb/fan kitne ghante chale to kitni units. (3 marks)"
+   ]
+  },
+  "class10-science-ch12": {
+   "revision": [
+    "Magnetic field lines: bahar N se S, andar S se N; closed curves, kabhi cross nahi; paas-paas = field tez.",
+    "Oersted: current se magnetic field. Right-hand thumb rule: angootha = current, ungliyan = field.",
+    "Seedhe taar: circular field (current badhao field badhe, door jao ghate). Solenoid: bar magnet jaisa field, andar uniform; soft iron core = electromagnet.",
+    "Force on current-carrying wire: Fleming's Left-Hand Rule (Force, Field, Current perpendicular).",
+    "DC motor: electrical -> mechanical; split ring commutator har aadhe chakkar par current palat-ta hai.",
+    "EMI (Faraday): relative motion se induced current; Fleming's Right-Hand Rule. Generator: mechanical -> electrical. AC India 50 Hz. Live laal, neutral kaala, earth hara; fuse live mein."
+   ],
+   "keypoints": [
+    "Compass needle field ki direction batati hai.",
+    "Current badhao to field badhta hai; taar se door jao to ghat-ta hai.",
+    "Electromagnet: current band karo to magnet band - cranes, electric bell mein use.",
+    "Motor: Fleming left-hand; Generator: Fleming right-hand - ulta mat karo.",
+    "AC lambi doori transmission mein energy kam kharab karta hai; DC ek hi direction (battery).",
+    "Short circuit: live-neutral touch ya overload; fuse/MCB circuit todkar aag se bachaata hai."
+   ],
+   "important": [
+    "Bar magnet ki field lines banao; properties (N se S, cross nahi) likho. (3 marks)",
+    "Oersted ka experiment aur right-hand thumb rule samjhao. (3 marks)",
+    "Solenoid ka field; electromagnet kaise banta hai aur uses. (3-5 marks)",
+    "Fleming's Left-Hand Rule ke saath DC motor ki working; split ring ka kaam. (5 marks)",
+    "Electromagnetic induction kya hai? Motor aur generator ka fark (table). Domestic wiring: teeno taar ke colours aur fuse/earth ka kaam. (3-5 marks)"
+   ]
+  },
+  "class10-maths-ch1": {
+   "revision": [
+    "Number system: N (natural) < W (whole) < Z (integers) < Q (rational) < R (real). Irrationals R mein, Q se bahar.",
+    "Euclid's Division Lemma: a = bq + r, 0 <= r < b. Algorithm se HCF: jab r = 0, aakhri divisor = HCF.",
+    "Fundamental Theorem of Arithmetic: har composite number ka prime factorisation unique (order chhodkar).",
+    "HCF = common primes ki sabse KAM power ka product. LCM = sabhi primes ki sabse ZYADA power ka product.",
+    "Do numbers ke liye: HCF x LCM = a x b.",
+    "Irrational: p/q mein na likha ja sake (sqrt2, sqrt3, pi). p/q terminating tabhi jab q = 2^m x 5^n (lowest terms)."
+   ],
+   "keypoints": [
+    "Example: HCF(225,135) = 45 - teen division steps, r = 0 par rukna.",
+    "12 = 2^2x3, 18 = 2x3^2: HCF = 6, LCM = 36. Check: 6 x 36 = 12 x 18.",
+    "HCF x LCM = a x b sirf do numbers ke liye - teen ke liye nahi (common mistake).",
+    "sqrt2 irrational: proof contradiction se - a, b co-prime maano, phir dono mein 2 common aa jaata hai.",
+    "Rational + irrational = irrational; lekin sqrt2 x sqrt2 = 2 (rational).",
+    "1/3 = 0.333... non-terminating repeating kyunki denominator mein prime 3 hai."
+   ],
+   "important": [
+    "Euclid's division algorithm se HCF nikaalo (steps likhna zaroori). (2-3 marks)",
+    "Prime factorisation se HCF aur LCM nikaalo aur HCF x LCM = a x b verify karo. (3 marks)",
+    "Prove karo ki sqrt2 (ya sqrt3, sqrt5) irrational hai. (3-5 marks)",
+    "Bina divide kiye batao terminating decimal hai ya nahi (denominator 2^m5^n check). (2-3 marks)",
+    "Rational + irrational irrational kyun hai - prove karo. (3 marks)"
+   ]
+  },
+  "class10-maths-ch2": {
+   "revision": [
+    "Polynomial: x ki whole-number powers wala expression. Degree = sabse badi power.",
+    "Linear (degree 1), quadratic (2), cubic (3). Degree n ke zyada se zyada n zeros.",
+    "Zero: woh k jisse p(k) = 0 - graph par jahan curve x-axis ko kaatta/chhoota hai.",
+    "Quadratic ax^2+bx+c: sum = -b/a, product = c/a.",
+    "Cubic: alpha+beta+gamma = -b/a, alpha.beta pairs ka sum = c/a, product = -d/a.",
+    "Zeros se polynomial: x^2 - (sum)x + (product)."
+   ],
+   "keypoints": [
+    "Example: x^2 - 5x + 6 ke zeros 2 aur 3; sum 5, product 6.",
+    "Parabola upar khulta hai agar a > 0, neeche agar a < 0.",
+    "x^2 (1 zero, chhoota hai), x^2 + 1 (0 zero, kaatta nahi) - graph se pehchano.",
+    "Sign ka dhyan: sum = -b/a mein minus lagta hai, product = c/a mein nahi.",
+    "Zeros check: p(k) = 0 rakh kar dekho.",
+    "Cubic ke zyada se zyada 3 zeros."
+   ],
+   "important": [
+    "Zeros nikaalo (factorisation se) aur sum/product verify karo. (2-3 marks)",
+    "Sum aur product diya ho to quadratic polynomial banao. (2-3 marks)",
+    "Graph dekar zeros ki sankhya batao (x-axis ke kaatne ke points gino). (2 marks)",
+    "Quadratic ke zeros alpha, beta hon to alpha+beta, alpha.beta aur usse judi values nikaalo. (3 marks)",
+    "Division algorithm (agar syllabus mein shamil ho) ya cubic relations par sawal. (3 marks)"
+   ]
+  },
+  "class10-maths-ch3": {
+   "revision": [
+    "Pair: a1x + b1y + c1 = 0 aur a2x + b2y + c2 = 0. Har equation ek seedhi line.",
+    "a1/a2 ≠ b1/b2: intersecting, exactly 1 solution (consistent).",
+    "a1/a2 = b1/b2 ≠ c1/c2: parallel, koi solution nahi (inconsistent).",
+    "a1/a2 = b1/b2 = c1/c2: coincident, infinite solutions (consistent dependent).",
+    "Hal ke tarike: graphical, substitution, elimination, cross-multiplication.",
+    "Cross-multiplication: x/(b1c2 - b2c1) = y/(c1a2 - c2a1) = 1/(a1b2 - a2b1) - pehle = 0 form mein likho."
+   ],
+   "keypoints": [
+    "Example: 2x+3y=5, 4x+6y=10 - ratios 1/2 teeno, infinite solutions.",
+    "x+2y=3, 2x+4y=7: 1/2 = 2/4 ≠ 3/7, parallel, no solution.",
+    "Substitution: ek equation se x (ya y) nikaalo, doosri mein daalo.",
+    "Elimination: coefficients barabar karke ghatao/jodo.",
+    "Word problem: x, y maano, do equations banao, hal karo, dono sharton mein check karo.",
+    "Sum 20, difference 4: x=12, y=8."
+   ],
+   "important": [
+    "Ratios compare karke batao: unique solution, no solution ya infinite. (2-3 marks)",
+    "Substitution ya elimination se pair solve karo aur answer check karo. (3 marks)",
+    "Cross-multiplication formula se solve karo (signs ka dhyan). (3 marks)",
+    "Graphical method se solve karo - dono lines banao, milna/parallel/coincident dikhao. (3-5 marks)",
+    "Word problem: do numbers, umar, ya speed wala sawal equation bana kar hal karo. (3-5 marks)"
+   ]
+  },
+  "class10-maths-ch4": {
+   "revision": [
+    "Standard form: ax^2 + bx + c = 0, a ≠ 0. Zyada se zyada 2 roots.",
+    "Roots ke 3 tarike: factorisation (middle term todo), completing the square, quadratic formula.",
+    "Quadratic formula: x = (-b ± sqrt(b^2 - 4ac)) / 2a.",
+    "Discriminant D = b^2 - 4ac: D>0 do alag real, D=0 barabar real, D<0 real roots nahi.",
+    "Graph: D>0 x-axis ko 2 jagah kaatta, D=0 chhoota, D<0 nahi kaatta.",
+    "Word problems: equation banao, hal karo, impossible root (jaise negative length) hatao."
+   ],
+   "keypoints": [
+    "Example: 2x^2 - 7x + 3 = 0, D = 25, roots 3 aur 1/2.",
+    "Completing square: x^2 + 6x + 5 = 0 -> (x+3)^2 = 4 -> x = -1 ya -5.",
+    "D < 0 ka matlab sirf ye hai ki roots real nahi, ye nahi ki roots hote hi nahi.",
+    "x^2 - 4x + 4 = 0: D = 0, barabar roots x = 2, 2.",
+    "Check zaroori: quadratic ka har root word problem mein valid nahi hota.",
+    "Pehle D nikalo, phir roots ka type batao - exam ka fast order."
+   ],
+   "important": [
+    "Factorisation (middle term split) se roots nikaalo. (2-3 marks)",
+    "Quadratic formula se roots nikaalo - D pehle likho. (3 marks)",
+    "Completing the square se hal karo. (3 marks)",
+    "D nikaalkar roots ki nature batao, bina solve kiye. (2-3 marks)",
+    "Word problem (consecutive numbers, area, speed): equation banao, solve karo, valid root chuno. (3-5 marks)"
+   ]
+  },
+  "class10-maths-ch5": {
+   "revision": [
+    "AP: har pad = pichhla pad + d. d = a2 - a1 (positive: badhti list, negative: ghat'ti).",
+    "n-th term: an = a + (n - 1)d.",
+    "Sum: Sn = n/2 [2a + (n - 1)d] ya Sn = n/2 (a + l), l = aakhri pad.",
+    "Pad check: an formula se n nikalo; whole number aaye to pad AP mein hai.",
+    "Teen numbers chahiye to a - d, a, a + d lo (jab sum diya ho).",
+    "Example: 3, 7, 11 ka 10th term = 3 + 9x4 = 39."
+   ],
+   "keypoints": [
+    "1, 2, 4, 8 AP nahi hai - difference barabar nahi.",
+    "AP ke pad graph par seedhi line par aate hain.",
+    "Sum mein n/2 se shuru karo, n-th term mein (n - 1).",
+    "Pehle 20 natural numbers ka sum 210 yaad rakho.",
+    "d negative ho to list ghat'ti hai (10, 7, 4, 1: d = -3).",
+    "n whole number nahi aaya to wo number AP ka pad nahi."
+   ],
+   "important": [
+    "AP ka n-th term nikaalo (a aur d diye hon). (2 marks)",
+    "Sn formula se pehle n padon ka sum nikaalo. (3 marks)",
+    "Diye gaye number ka pad number nikaalo ya batao ki AP mein nahi. (3 marks)",
+    "Teen numbers AP mein hain aur unka sum diya ho - numbers nikaalo (a - d, a, a + d). (3 marks)",
+    "Word problem: salary/savings/penny wala sawal AP bana kar hal karo. (3-5 marks)"
+   ]
+  },
+  "class10-maths-ch6": {
+   "revision": [
+    "Similar triangles: kon barabar, sides proportional. Shape same, size alag.",
+    "Criteria: AA (do kon), SSS (3 sides ka ratio), SAS (1 kon + 2 sides ratio).",
+    "Areas ka ratio = sides ke ratio ka square: (a/b)^2.",
+    "BPT (Thales): DE || BC to AD/DB = AE/EC. Converse bhi sach.",
+    "Pythagoras: hypotenuse^2 = base^2 + height^2. Hypotenuse = sabse lambi side, right angle ke samne.",
+    "Converse: c^2 = a^2 + b^2 ho to triangle right-angled hai."
+   ],
+   "keypoints": [
+    "Sides ratio 2:3 to areas ratio 4:9 - square karna na bhoolo.",
+    "AD = 2, DB = 3, AE = 4 to EC = 6 (2/3 = 4/EC).",
+    "Triplets yaad rakho: 3,4,5 aur 5,12,13.",
+    "Similar mein corresponding sides pehle match karo (kon ke samne wali side).",
+    "Hypotenuse 13, ek side 5 to doosri 12.",
+    "Areas 16, 25 to sides ratio 4:5 (square root lo)."
+   ],
+   "important": [
+    "BPT ka use: DE || BC diya ho to missing side nikaalo. (2-3 marks)",
+    "Similarity prove karo (AA/SSS/SAS) aur ratio se unknown side nikaalo. (3 marks)",
+    "Areas theorem: sides ratio diya ho to areas ratio (ya ulta). (2-3 marks)",
+    "Pythagoras par numericals aur converse se right triangle check. (2-3 marks)",
+    "Similar triangles + BPT ka proof-based sawal (theorem wala). (3-5 marks)"
+   ]
+  }
+ },
+ "formulaSheets": {
+  "class10-maths": [
+   {
+    "topic": "Real Numbers",
+    "formulas": [
+     "a = bq + r, 0 <= r < b (Euclid division lemma)",
+     "HCF(a,b) x LCM(a,b) = a x b"
+    ]
+   },
+   {
+    "topic": "Polynomials",
+    "formulas": [
+     "Quadratic: sum of zeroes = -b/a, product = c/a",
+     "Cubic: sum = -b/a, sum of pairwise products = c/a, product = -d/a"
+    ]
+   },
+   {
+    "topic": "Pair of Linear Equations",
+    "formulas": [
+     "Unique solution: a1/a2 != b1/b2",
+     "No solution: a1/a2 = b1/b2 != c1/c2",
+     "Infinite: a1/a2 = b1/b2 = c1/c2"
+    ]
+   },
+   {
+    "topic": "Quadratic Equations",
+    "formulas": [
+     "x = (-b +/- root(b^2 - 4ac)) / 2a",
+     "D > 0: 2 real roots; D = 0: equal roots; D < 0: no real roots"
+    ]
+   },
+   {
+    "topic": "Arithmetic Progression",
+    "formulas": [
+     "an = a + (n-1)d",
+     "Sn = n/2 [2a + (n-1)d] = n/2 (a + l)"
+    ]
+   },
+   {
+    "topic": "Triangles",
+    "formulas": [
+     "BPT (Thales): DE || BC => AD/DB = AE/EC",
+     "Pythagoras: AC^2 = AB^2 + BC^2",
+     "Area ratio of similar triangles = square of side ratio"
+    ]
+   },
+   {
+    "topic": "Coordinate Geometry",
+    "formulas": [
+     "Distance = root((x2-x1)^2 + (y2-y1)^2)",
+     "Section formula: ((mx2+nx1)/(m+n), (my2+ny1)/(m+n))",
+     "Midpoint: ((x1+x2)/2, (y1+y2)/2)"
+    ]
+   },
+   {
+    "topic": "Trigonometry",
+    "formulas": [
+     "sin^2 A + cos^2 A = 1",
+     "1 + tan^2 A = sec^2 A",
+     "1 + cot^2 A = cosec^2 A",
+     "sin(90-A) = cos A, tan(90-A) = cot A"
+    ]
+   },
+   {
+    "topic": "Circles",
+    "formulas": [
+     "Tangent radius par perpendicular hoti hai",
+     "Bahar point se dono tangents ki lambai barabar"
+    ]
+   },
+   {
+    "topic": "Areas related to Circles",
+    "formulas": [
+     "Sector area = (theta/360) x pi r^2",
+     "Arc length = (theta/360) x 2 pi r"
+    ]
+   },
+   {
+    "topic": "Surface Areas and Volumes",
+    "formulas": [
+     "Cylinder: CSA 2 pi r h, V pi r^2 h",
+     "Cone: CSA pi r l, V (1/3) pi r^2 h",
+     "Sphere: SA 4 pi r^2, V (4/3) pi r^3",
+     "Hemisphere: SA 3 pi r^2, V (2/3) pi r^3"
+    ]
+   },
+   {
+    "topic": "Statistics",
+    "formulas": [
+     "Mean = sum fi xi / sum fi",
+     "Mode = l + (f1-f0)/(2f1-f0-f2) x h",
+     "Median = l + (n/2 - cf)/f x h"
+    ]
+   },
+   {
+    "topic": "Probability",
+    "formulas": [
+     "P(E) = favourable outcomes / total outcomes",
+     "P(E) + P(not E) = 1"
+    ]
+   }
+  ]
+ },
+ "quotes": [
+  "Chhote chhote steps roz lo - syllabus apne aap chhota lagega.",
+  "Revision hi asli padhai hai. Ek baar padho, teen baar revise karo.",
+  "Galtiyan mat daro - har galat answer ek seekh hai.",
+  "Kal mat kaho. Aaj ka ek chapter, kal ka confidence.",
+  "Practice se pakka, revision se yaad.",
+  "Mushkil chapter ko todna hai to use chhote tukdon mein baanto.",
+  "Formula ratna nahi, samajhna hai - phir kabhi bhoologe nahi.",
+  "Discipline ek din ka nahi, roz ka kaam hai.",
+  "Speed accuracy ke baad aati hai. Pehle sahi, phir fast.",
+  "Apne aap se compare karo - kal se behtar, bas yahi goal."
+ ]
+}

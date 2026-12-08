@@ -1,0 +1,63 @@
+/* DevSpace class-notes service worker: offline shell + saved PDFs */
+var SHELL = "dsp-shell-v1796745597";
+var SAVED = "dsp-saved-notes";
+var SHELL_FILES = [
+  "./",
+  "index.html",
+  "styles.css",
+  "app.js",
+  "mcq.json",
+  "data.json",
+  "studyaids.json",
+  "announcements.json",
+  "manifest.webmanifest",
+  "assets/mascot.png",
+  "assets/icon-192.png",
+  "assets/icon-512.png",
+  "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"
+];
+
+self.addEventListener("install", function (e) {
+  e.waitUntil(
+    caches.open(SHELL).then(function (c) {
+      return Promise.all(SHELL_FILES.map(function (f) { return c.add(f).catch(function () {}); }));
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener("activate", function (e) {
+  e.waitUntil(self.clients.claim());
+});
+
+self.addEventListener("fetch", function (e) {
+  var url = new URL(e.request.url);
+  if (e.request.method !== "GET") return;
+  // PDFs: try network, fall back to saved cache (bookmarked notes work offline)
+  if (url.pathname.indexOf("/pdfs/") !== -1 || url.pathname.endsWith(".pdf")) {
+    e.respondWith(
+      fetch(e.request).then(function (res) {
+        var copy = res.clone();
+        caches.open(SAVED).then(function (c) { c.put(e.request, copy); });
+        return res;
+      }).catch(function () {
+        return caches.match(e.request).then(function (hit) {
+          return hit || new Response("This note is not saved for offline use yet.", { status: 404 });
+        });
+      })
+    );
+    return;
+  }
+  // App shell: cache-first, then network
+  e.respondWith(
+    caches.match(e.request).then(function (hit) {
+      return hit || fetch(e.request).then(function (res) {
+        if (res.ok && (url.origin === location.origin)) {
+          var copy = res.clone();
+          caches.open(SHELL).then(function (c) { c.put(e.request, copy); });
+        }
+        return res;
+      });
+    })
+  );
+});

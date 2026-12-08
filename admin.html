@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-palette="charcoal-orange">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Notes Admin (local tool) - DevSpace with Prashant</title>
+<link rel="icon" type="image/png" href="assets/mascot.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .admin-wrap{max-width:940px;margin:0 auto;padding:26px 18px 60px}
+  .admin-row{display:grid;grid-template-columns:1fr;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:13px;padding:14px;margin-bottom:10px}
+  .admin-row input,.admin-row select,.admin-row textarea{background:var(--surface2);border:1px solid var(--border);border-radius:9px;color:var(--text);padding:9px 11px;font-size:.9rem;width:100%;font-family:inherit}
+  .admin-row .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+  .admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+  .danger{border-color:#7f1d1d;color:#fca5a5}
+  h1{font-size:1.3rem}
+  .hint{color:var(--muted);font-size:.85rem;margin-top:6px;line-height:1.5}
+  .warn{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:11px;padding:12px 14px;margin:14px 0;font-size:.85rem;color:var(--muted)}
+  .atabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
+  .atab{background:var(--surface2);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:8px 16px;font-size:.88rem;cursor:pointer}
+  .atab.active{color:var(--accent);border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="admin-wrap">
+  <h1>Notes Admin (local tool)</h1>
+  <div class="warn">
+    This is a local editing helper, not a secure admin area: it has no login and anyone who opens
+    this page can use it. It changes nothing on the live website by itself. Edits are stored in this
+    browser only; to publish, export the JSON file and send it to the site maintainer.
+    This page is not linked from the site and is marked noindex.
+  </div>
+  <div class="atabs">
+    <button class="atab active" data-tab="chapters" type="button">Chapters</button>
+    <button class="atab" data-tab="announcements" type="button">Announcements</button>
+    <button class="atab" data-tab="mcq" type="button">MCQ Questions</button>
+  </div>
+  <div id="panel"></div>
+</div>
+<script>
+(function(){
+  var $ = function(s){return document.querySelector(s)};
+  var tab = "chapters";
+  var chapters = null, ann = null, mcq = null, mcqChap = null;
+  function lsGet(k){ try { return JSON.parse(localStorage.getItem(k) || "null"); } catch(e){ return null; } }
+  function lsSet(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;"); }
+  function download(name, obj){
+    var blob = new Blob([JSON.stringify(obj, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  }
+  function fetchJson(url){ return fetch(url).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }); }
+
+  /* ---------- chapters ---------- */
+  var FIELDS = ["title","cls","subject","ch","url","size_kb","pages","added"];
+  function renderChapters(){
+    var p = $("#panel");
+    var html = '<div class="admin-actions">' +
+      '<button class="btn" id="addBtn" type="button">+ Add chapter</button>' +
+      '<button class="btn ghost" id="expBtn" type="button">Export data.json</button>' +
+      '<button class="btn ghost" id="rstBtn" type="button">Reset local changes</button></div><div id="rows"></div>';
+    p.innerHTML = html;
+    var box = $("#rows");
+    (chapters.chapters||[]).forEach(function(c, i){
+      var div = document.createElement("div");
+      div.className = "admin-row";
+      var h = '<div class="cols">';
+      FIELDS.slice(0,4).forEach(function(f){ h += '<input data-f="'+f+'" value="'+esc(c[f])+'" placeholder="'+f+'">'; });
+      h += '</div><div class="cols">';
+      FIELDS.slice(4).forEach(function(f){ h += '<input data-f="'+f+'" value="'+esc(c[f])+'" placeholder="'+f+'">'; });
+      h += '</div><button class="btn ghost danger" type="button">Remove</button>';
+      div.innerHTML = h;
+      div.querySelectorAll("input").forEach(function(inp){
+        inp.addEventListener("input", function(){ c[inp.getAttribute("data-f")] = inp.value; lsSet("dsp-admin-data", chapters); });
+      });
+      div.querySelector(".danger").addEventListener("click", function(){
+        if (confirm("Remove '" + c.title + "'?")) { chapters.chapters.splice(i,1); lsSet("dsp-admin-data", chapters); renderChapters(); }
+      });
+      box.appendChild(div);
+    });
+    if (!(chapters.chapters||[]).length) box.innerHTML = '<p class="hint">No chapters in data.json yet.</p>';
+    $("#addBtn").addEventListener("click", function(){
+      chapters.chapters = chapters.chapters || [];
+      chapters.chapters.push({id:"", title:"New chapter", cls:10, subject:"Science", subject_key:"science", ch:"", url:"pdfs/", file:"pdfs/", size_kb:"", pages:"", added:new Date().toISOString().slice(0,10), updated:new Date().toISOString().slice(0,10), available:true});
+      lsSet("dsp-admin-data", chapters); renderChapters();
+    });
+    $("#expBtn").addEventListener("click", function(){ download("data.json", chapters); });
+    $("#rstBtn").addEventListener("click", function(){
+      if (confirm("Discard local chapter changes and reload data.json?")) { localStorage.removeItem("dsp-admin-data"); loadChapters(true); }
+    });
+  }
+  function loadChapters(force){
+    var local = force ? null : lsGet("dsp-admin-data");
+    if (local) { chapters = local; renderChapters(); return; }
+    fetchJson("data.json").then(function(j){ chapters = j || {chapters:[]}; renderChapters(); });
+  }
+
+  /* ---------- announcements ---------- */
+  function renderAnn(){
+    var p = $("#panel");
+    p.innerHTML = '<div class="admin-actions">' +
+      '<button class="btn" id="aAdd" type="button">+ Add announcement</button>' +
+      '<button class="btn ghost" id="aExp" type="button">Export announcements.json</button>' +
+      '<button class="btn ghost" id="aRst" type="button">Reset local changes</button></div><div id="rows"></div>';
+    var box = $("#rows");
+    ann.forEach(function(a, i){
+      var div = document.createElement("div");
+      div.className = "admin-row";
+      div.innerHTML = '<div class="cols">' +
+        '<input data-f="title" value="'+esc(a.title)+'" placeholder="Title">' +
+        '<input data-f="date" value="'+esc(a.date)+'" placeholder="Date (YYYY-MM-DD)">' +
+        '<input data-f="id" value="'+esc(a.id)+'" placeholder="id (unique)">' +
+        '</div><textarea data-f="body" rows="2" placeholder="Body">'+esc(a.body)+'</textarea>' +
+        '<button class="btn ghost danger" type="button">Remove</button>';
+      div.querySelectorAll("input,textarea").forEach(function(inp){
+        inp.addEventListener("input", function(){ a[inp.getAttribute("data-f")] = inp.value; lsSet("dsp-admin-ann", ann); });
+      });
+      div.querySelector(".danger").addEventListener("click", function(){
+        if (confirm("Remove this announcement?")) { ann.splice(i,1); lsSet("dsp-admin-ann", ann); renderAnn(); }
+      });
+      box.appendChild(div);
+    });
+    if (!ann.length) box.innerHTML = '<p class="hint">No announcements.</p>';
+    $("#aAdd").addEventListener("click", function(){
+      ann.unshift({ id: "ann-" + Date.now(), title: "New announcement", body: "", date: new Date().toISOString().slice(0,10) });
+      lsSet("dsp-admin-ann", ann); renderAnn();
+    });
+    $("#aExp").addEventListener("click", function(){ download("announcements.json", ann); });
+    $("#aRst").addEventListener("click", function(){
+      if (confirm("Discard local announcement changes?")) { localStorage.removeItem("dsp-admin-ann"); loadAnn(true); }
+    });
+  }
+  function loadAnn(force){
+    var local = force ? null : lsGet("dsp-admin-ann");
+    if (local) { ann = local; renderAnn(); return; }
+    fetchJson("announcements.json").then(function(j){ ann = j || []; renderAnn(); });
+  }
+
+  /* ---------- MCQ ---------- */
+  function renderMcq(){
+    var p = $("#panel");
+    var keys = Object.keys(mcq);
+    var h = '<div class="admin-actions">' +
+      '<select id="mChap" class="sel" style="min-width:220px">';
+    keys.forEach(function(k){ h += '<option value="'+esc(k)+'"'+(k===mcqChap?" selected":"")+'>'+esc(k)+'</option>'; });
+    h += '</select>' +
+      '<button class="btn" id="mAddQ" type="button">+ Add question</button>' +
+      '<button class="btn" id="mAddC" type="button">+ Add chapter set</button>' +
+      '<button class="btn ghost" id="mExp" type="button">Export mcq.json</button>' +
+      '<button class="btn ghost" id="mRst" type="button">Reset local changes</button></div>' +
+      '<p class="hint">Questions are shown on the site labelled as sample practice questions.</p><div id="rows"></div>';
+    p.innerHTML = h;
+    $("#mChap").addEventListener("change", function(){ mcqChap = $("#mChap").value; renderMcq(); });
+    var box = $("#rows");
+    var qs = mcq[mcqChap] || [];
+    qs.forEach(function(q, i){
+      var div = document.createElement("div");
+      div.className = "admin-row";
+      var qh = '<textarea data-f="q" rows="2" placeholder="Question">'+esc(q.q)+'</textarea><div class="cols">';
+      (q.opts||[]).forEach(function(o, oi){ qh += '<input data-opt="'+oi+'" value="'+esc(o)+'" placeholder="Option '+(oi+1)+'">'; });
+      qh += '</div><div class="cols">' +
+        '<select data-f="a">' + [0,1,2,3].map(function(n){ return '<option value="'+n+'"'+(q.a===n?" selected":"")+'>Correct: option '+(n+1)+'</option>'; }).join("") + '</select>' +
+        '<select data-f="level">' + ["easy","medium","hard"].map(function(l){ return '<option'+(q.level===l?" selected":"")+'>'+l+'</option>'; }).join("") + '</select>' +
+        '</div><textarea data-f="why" rows="2" placeholder="Explanation">'+esc(q.why)+'</textarea>' +
+        '<button class="btn ghost danger" type="button">Remove question</button>';
+      div.innerHTML = qh;
+      div.querySelectorAll("[data-f]").forEach(function(inp){
+        inp.addEventListener("input", function(){
+          var f = inp.getAttribute("data-f");
+          q[f] = f === "a" ? parseInt(inp.value,10) : inp.value;
+          lsSet("dsp-admin-mcq", mcq);
+        });
+      });
+      div.querySelectorAll("[data-opt]").forEach(function(inp){
+        inp.addEventListener("input", function(){ q.opts[parseInt(inp.getAttribute("data-opt"),10)] = inp.value; lsSet("dsp-admin-mcq", mcq); });
+      });
+      div.querySelector(".danger").addEventListener("click", function(){
+        if (confirm("Remove this question?")) { qs.splice(i,1); lsSet("dsp-admin-mcq", mcq); renderMcq(); }
+      });
+      box.appendChild(div);
+    });
+    if (!qs.length) box.innerHTML = '<p class="hint">No questions in this set yet.</p>';
+    $("#mAddQ").addEventListener("click", function(){
+      mcq[mcqChap] = mcq[mcqChap] || [];
+      mcq[mcqChap].push({ q: "", opts: ["", "", "", ""], a: 0, why: "", level: "easy" });
+      lsSet("dsp-admin-mcq", mcq); renderMcq();
+    });
+    $("#mAddC").addEventListener("click", function(){
+      var name = prompt("Chapter set id (e.g. class10-science-ch4):");
+      if (name && !mcq[name]) { mcq[name] = []; mcqChap = name; lsSet("dsp-admin-mcq", mcq); renderMcq(); }
+    });
+    $("#mExp").addEventListener("click", function(){ download("mcq.json", mcq); });
+    $("#mRst").addEventListener("click", function(){
+      if (confirm("Discard local MCQ changes?")) { localStorage.removeItem("dsp-admin-mcq"); loadMcq(true); }
+    });
+  }
+  function loadMcq(force){
+    var local = force ? null : lsGet("dsp-admin-mcq");
+    if (local) { mcq = local; mcqChap = mcqChap || Object.keys(mcq)[0]; renderMcq(); return; }
+    fetchJson("mcq.json").then(function(j){ mcq = j || {}; mcqChap = Object.keys(mcq)[0]; renderMcq(); });
+  }
+
+  /* ---------- tabs ---------- */
+  document.querySelectorAll(".atab").forEach(function(b){
+    b.addEventListener("click", function(){
+      tab = b.getAttribute("data-tab");
+      document.querySelectorAll(".atab").forEach(function(x){ x.classList.toggle("active", x === b); });
+      if (tab === "chapters") chapters ? renderChapters() : loadChapters();
+      else if (tab === "announcements") ann ? renderAnn() : loadAnn();
+      else mcq ? renderMcq() : loadMcq();
+    });
+  });
+  loadChapters();
+})();
+</script>
+</body>
+</html>
