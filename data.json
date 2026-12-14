@@ -1,13 +1,15 @@
 {
   "site": "DevSpace with Prashant - Class Notes",
   "tagline": "Learn Smart. Practice Better. Achieve More.",
-  "generated": "2026-12-09",
+  "generated": "2026-12-14",
   "classes": [
+    11,
     10,
     9,
     8
   ],
   "subjects": [
+    "Physics",
     "Science",
     "Mathematics"
   ],
@@ -21,6 +23,66 @@
     "class-8-maths": "zips/class-8-maths.zip"
   },
   "chapters": [
+    {
+      "id": "class11-physics-ch1",
+      "title": "Units and Measurement",
+      "cls": 11,
+      "subject": "Physics",
+      "subject_key": "physics",
+      "ch": 1,
+      "url": "https://legendcyber28.github.io/class-notes/pdfs/6-class-11-physics-ch1-units-and-measurement.pdf",
+      "file": "pdfs/6-class-11-physics-ch1-units-and-measurement.pdf",
+      "size_kb": 824,
+      "pages": 23,
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "available": true
+    },
+    {
+      "id": "class11-physics-ch2",
+      "title": "Motion in a Straight Line",
+      "cls": 11,
+      "subject": "Physics",
+      "subject_key": "physics",
+      "ch": 2,
+      "url": "https://legendcyber28.github.io/class-notes/pdfs/7-class-11-physics-ch2-motion-in-a-straight-line.pdf",
+      "file": "pdfs/7-class-11-physics-ch2-motion-in-a-straight-line.pdf",
+      "size_kb": 608,
+      "pages": 20,
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "available": true
+    },
+    {
+      "id": "class11-physics-ch3",
+      "title": "Motion in a Plane",
+      "cls": 11,
+      "subject": "Physics",
+      "subject_key": "physics",
+      "ch": 3,
+      "url": "https://legendcyber28.github.io/class-notes/pdfs/8-class-11-physics-ch3-motion-in-a-plane.pdf",
+      "file": "pdfs/8-class-11-physics-ch3-motion-in-a-plane.pdf",
+      "size_kb": 539,
+      "pages": 19,
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "available": true
+    },
+    {
+      "id": "class11-physics-ch4",
+      "title": "Laws of Motion",
+      "cls": 11,
+      "subject": "Physics",
+      "subject_key": "physics",
+      "ch": 4,
+      "url": "https://legendcyber28.github.io/class-notes/pdfs/9-class-11-physics-ch4-laws-of-motion.pdf",
+      "file": "pdfs/9-class-11-physics-ch4-laws-of-motion.pdf",
+      "size_kb": 452,
+      "pages": 16,
+      "added": "2026-12-14",
+      "updated": "2026-12-14",
+      "available": true
+    },
     {
       "id": "class10-science-ch1",
       "title": "Chemical Reactions and Equations",
