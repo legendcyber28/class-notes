@@ -1,5 +1,5 @@
 /* DevSpace class-notes service worker: offline shell + saved PDFs */
-var SHELL = "dsp-shell-v202612150124";
+var SHELL = "dsp-shell-v202612150126";
 var SAVED = "dsp-saved-notes";
 var SHELL_FILES = [
   "./",
@@ -21,7 +21,7 @@ var SHELL_FILES = [
 self.addEventListener("install", function (e) {
   e.waitUntil(
     caches.open(SHELL).then(function (c) {
-      return Promise.all(SHELL_FILES.map(function (f) { return c.add(f).catch(function () {}); }));
+      return Promise.all(SHELL_FILES.map(function (f) { return c.add(new Request(f, { cache: "reload" })).catch(function () {}); }));
     }).then(function () { return self.skipWaiting(); })
   );
 });
