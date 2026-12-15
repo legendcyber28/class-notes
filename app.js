@@ -376,7 +376,7 @@ function viewHome() {
 
   sectionTitle("Browse by class");
   var cls = el("div", "classrow");
-  [10, 9, 8].forEach(function (n) {
+  [11, 10, 9, 8].forEach(function (n) {
     var chip = el("button", "chip big", "Class " + n);
     chip.type = "button";
     chip.onclick = function () { S.filterClass = n; go("library"); };
@@ -406,12 +406,12 @@ function filterBar() {
   inp.oninput = function () { S.q = inp.value; renderList(); };
   bar.appendChild(inp);
   var clsSel = el("select", "sel");
-  clsSel.innerHTML = '<option value="">All classes</option><option>10</option><option>9</option><option>8</option>';
+  clsSel.innerHTML = '<option value="">All classes</option><option>11</option><option>10</option><option>9</option><option>8</option>';
   clsSel.value = S.filterClass || "";
   clsSel.onchange = function () { S.filterClass = clsSel.value || null; renderList(); };
   bar.appendChild(clsSel);
   var subSel = el("select", "sel");
-  subSel.innerHTML = '<option value="">All subjects</option><option>Science</option><option>Mathematics</option>';
+  subSel.innerHTML = '<option value="">All subjects</option><option>Physics</option><option>Science</option><option>Mathematics</option>';
   subSel.value = S.filterSub || "";
   subSel.onchange = function () { S.filterSub = subSel.value || null; renderList(); };
   bar.appendChild(subSel);
@@ -470,7 +470,7 @@ function viewSearch() {
 function viewClasses() {
   clearView();
   sectionTitle("Classes");
-  [10, 9, 8].forEach(function (n) {
+  [11, 10, 9, 8].forEach(function (n) {
     var subs = {};
     S.chapters.forEach(function (c) { if (c.cls === n) subs[c.subject] = (subs[c.subject] || 0) + 1; });
     var box = el("div", "card classcard");
@@ -1167,10 +1167,10 @@ function viewProfile() {
   box.appendChild(inp);
   var grid2 = el("div", "btns wrap");
   var clsSel = el("select", "sel");
-  clsSel.innerHTML = '<option value="">Your class</option><option>8</option><option>9</option><option>10</option>';
+  clsSel.innerHTML = '<option value="">Your class</option><option>8</option><option>9</option><option>10</option><option>11</option>';
   clsSel.value = p.cls || "";
   var subSel = el("select", "sel");
-  subSel.innerHTML = '<option value="">Favourite subject</option><option>Science</option><option>Mathematics</option>';
+  subSel.innerHTML = '<option value="">Favourite subject</option><option>Physics</option><option>Science</option><option>Mathematics</option>';
   subSel.value = p.subject || "";
   var goalInp = el("input", "sel"); goalInp.type = "number"; goalInp.min = "1"; goalInp.max = "10";
   goalInp.value = D.goal || 1; goalInp.title = "Daily chapter goal"; goalInp.setAttribute("aria-label", "Daily chapter goal");
