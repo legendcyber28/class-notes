@@ -1267,6 +1267,66 @@
    "added": "2026-12-15",
    "updated": "2026-12-15",
    "available": true
+  },
+  {
+   "id": "class11-physics-ch9",
+   "title": "Mechanical Properties of Fluids",
+   "cls": 11,
+   "subject": "Physics",
+   "subject_key": "physics",
+   "ch": 9,
+   "url": "https://legendcyber28.github.io/class-notes/pdfs/1-class-11-physics-ch9-mechanical-properties-of-fluids.pdf",
+   "file": "pdfs/1-class-11-physics-ch9-mechanical-properties-of-fluids.pdf",
+   "size_kb": 779,
+   "pages": 21,
+   "added": "2026-12-15",
+   "updated": "2026-12-15",
+   "available": true
+  },
+  {
+   "id": "class11-physics-ch10",
+   "title": "Thermal Properties of Matter",
+   "cls": 11,
+   "subject": "Physics",
+   "subject_key": "physics",
+   "ch": 10,
+   "url": "https://legendcyber28.github.io/class-notes/pdfs/2-class-11-physics-ch10-thermal-properties-of-matter.pdf",
+   "file": "pdfs/2-class-11-physics-ch10-thermal-properties-of-matter.pdf",
+   "size_kb": 621,
+   "pages": 17,
+   "added": "2026-12-15",
+   "updated": "2026-12-15",
+   "available": true
+  },
+  {
+   "id": "class11-physics-ch11",
+   "title": "Thermodynamics",
+   "cls": 11,
+   "subject": "Physics",
+   "subject_key": "physics",
+   "ch": 11,
+   "url": "https://legendcyber28.github.io/class-notes/pdfs/3-class-11-physics-ch11-thermodynamics.pdf",
+   "file": "pdfs/3-class-11-physics-ch11-thermodynamics.pdf",
+   "size_kb": 665,
+   "pages": 20,
+   "added": "2026-12-15",
+   "updated": "2026-12-15",
+   "available": true
+  },
+  {
+   "id": "class11-physics-ch12",
+   "title": "Kinetic Theory",
+   "cls": 11,
+   "subject": "Physics",
+   "subject_key": "physics",
+   "ch": 12,
+   "url": "https://legendcyber28.github.io/class-notes/pdfs/4-class-11-physics-ch12-kinetic-theory.pdf",
+   "file": "pdfs/4-class-11-physics-ch12-kinetic-theory.pdf",
+   "size_kb": 779,
+   "pages": 21,
+   "added": "2026-12-15",
+   "updated": "2026-12-15",
+   "available": true
   }
  ]
 }
