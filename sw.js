@@ -1,5 +1,5 @@
 /* DevSpace class-notes service worker: offline shell + saved PDFs */
-var SHELL = "dsp-shell-v202612150126";
+var SHELL = "dsp-shell-v202612150130";
 var SAVED = "dsp-saved-notes";
 var SHELL_FILES = [
   "./",
@@ -50,6 +50,21 @@ self.addEventListener("fetch", function (e) {
         return caches.match(e.request).then(function (hit) {
           return hit || new Response("This note is not saved for offline use yet.", { status: 404 });
         });
+      })
+    );
+    return;
+  }
+  // Chapter data and quizzes: network-first so new chapters show up immediately
+  if (/\.(json)$/.test(url.pathname)) {
+    e.respondWith(
+      fetch(e.request).then(function (res) {
+        if (res.ok) {
+          var copy = res.clone();
+          caches.open(SHELL).then(function (c) { c.put(e.request, copy); });
+        }
+        return res;
+      }).catch(function () {
+        return caches.match(e.request);
       })
     );
     return;
