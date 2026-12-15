@@ -1,5 +1,5 @@
 /* DevSpace class-notes service worker: offline shell + saved PDFs */
-var SHELL = "dsp-shell-v202612150118";
+var SHELL = "dsp-shell-v202612150124";
 var SAVED = "dsp-saved-notes";
 var SHELL_FILES = [
   "./",
